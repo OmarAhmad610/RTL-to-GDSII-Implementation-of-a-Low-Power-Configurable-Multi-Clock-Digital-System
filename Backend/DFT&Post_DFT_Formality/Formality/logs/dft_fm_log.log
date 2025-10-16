@@ -1,0 +1,362 @@
+
+                                 Formality (R)
+
+               Version L-2016.03-SP1 for linux64 - Apr 13, 2016 
+
+                    Copyright (c) 1988 - 2016 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+            or distribution of this software is strictly prohibited.
+
+  ** Highlights of Formality (R) Version L-2016.03 **
+   - New alternate verification strategies for resolving inconclusive verifications
+   - Automation for deploying alternate strategies
+   - New command to export the mapping of reference to implementation registers
+   - New capability to combine PG and low power information from db libraries with Verilog functional models
+
+   * Please refer to the Formality Release Notes for details and additional enhancements
+
+Build: 4031317
+Hostname: IC (RHEL64)
+Current time: Wed Oct  1 01:20:47 2025
+
+Loading db file '/opt/Synopsys/Formality2016/libraries/syn/gtech.db'
+########################### Define Top Module ############################
+set top_module SYS_TOP
+SYS_TOP
+######################### Formality Setup File ###########################
+set synopsys_auto_setup true
+true
+set_svf "../../DFT/set_case_analysis_0/$top_module.svf"
+SVF set to '../../DFT/set_case_analysis_0/SYS_TOP.svf'.
+1
+set fh [open system.lst r+]
+file13
+set rtl [read $fh]
+/home/IC/Projects/System/RTL/ALU/ALU.v
+/home/IC/Projects/System/RTL/ASYNC_FIFO/ASYNC_FIFO.v
+/home/IC/Projects/System/RTL/ASYNC_FIFO/DF_SYNC.v
+/home/IC/Projects/System/RTL/ASYNC_FIFO/FIFO_MEM_CNTRL.v
+/home/IC/Projects/System/RTL/ASYNC_FIFO/FIFO_RD.v
+/home/IC/Projects/System/RTL/ASYNC_FIFO/FIFO_WR.v
+/home/IC/Projects/System/RTL/ClkDiv/ClkDiv.v
+/home/IC/Projects/System/RTL/CLK_GATE/CLK_GATE.v
+/home/IC/Projects/System/RTL/DATA_SYNC/DATA_SYNC.v
+/home/IC/Projects/System/RTL/MUX_Prescale/MUX_Prescale.v
+/home/IC/Projects/System/RTL/PULSE_GEN/PULSE_GEN.v
+/home/IC/Projects/System/RTL/RegFile/RegFile.v
+/home/IC/Projects/System/RTL/RST_SYNC/RST_SYNC.v
+/home/IC/Projects/System/RTL/SYS_CTRL/SYS_CTRL.v
+/home/IC/Projects/System/RTL/UART/UART_RX/data_sampling.v
+/home/IC/Projects/System/RTL/UART/UART_RX/Deserializer.v
+/home/IC/Projects/System/RTL/UART/UART_RX/edge_bit_cnt.v
+/home/IC/Projects/System/RTL/UART/UART_RX/FSM_RX.v
+/home/IC/Projects/System/RTL/UART/UART_RX/Parity_chk.v
+/home/IC/Projects/System/RTL/UART/UART_RX/stop_chk.v
+/home/IC/Projects/System/RTL/UART/UART_RX/strt_chk.v
+/home/IC/Projects/System/RTL/UART/UART_RX/UART_RX.v
+/home/IC/Projects/System/RTL/UART/UART_TX/FSM_TX.v
+/home/IC/Projects/System/RTL/UART/UART_TX/MUX.v
+/home/IC/Projects/System/RTL/UART/UART_TX/Parity.v
+/home/IC/Projects/System/RTL/UART/UART_TX/serializer.v
+/home/IC/Projects/System/RTL/UART/UART_TX/UART_TX.v
+/home/IC/Projects/System/RTL/UART/UART.v
+/home/IC/Projects/System/RTL/SYS_TOP(DFT)/SYS_TOP.v
+/home/IC/Projects/System/RTL/SYS_TOP(DFT)/mux2X1.v
+
+set designs ""
+regsub -all "\n" $rtl " " designs
+30
+set SSLIB "/home/IC/tsmc_fb_cl013g_sc/aci/sc-m/synopsys/scmetro_tsmc_cl013g_rvt_ss_1p08v_125c.db"
+/home/IC/tsmc_fb_cl013g_sc/aci/sc-m/synopsys/scmetro_tsmc_cl013g_rvt_ss_1p08v_125c.db
+set TTLIB "/home/IC/tsmc_fb_cl013g_sc/aci/sc-m/synopsys/scmetro_tsmc_cl013g_rvt_tt_1p2v_25c.db"
+/home/IC/tsmc_fb_cl013g_sc/aci/sc-m/synopsys/scmetro_tsmc_cl013g_rvt_tt_1p2v_25c.db
+set FFLIB "/home/IC/tsmc_fb_cl013g_sc/aci/sc-m/synopsys/scmetro_tsmc_cl013g_rvt_ff_1p32v_m40c.db"
+/home/IC/tsmc_fb_cl013g_sc/aci/sc-m/synopsys/scmetro_tsmc_cl013g_rvt_ff_1p32v_m40c.db
+######################### Reference Container ############################
+## Read Reference technology libraries
+read_db -container Ref "$SSLIB"
+Loading db file '/home/IC/tsmc_fb_cl013g_sc/aci/sc-m/synopsys/scmetro_tsmc_cl013g_rvt_ss_1p08v_125c.db'
+Created container 'Ref'
+Current container set to 'Ref'
+1
+read_db -container Ref "$TTLIB"
+Loading db file '/home/IC/tsmc_fb_cl013g_sc/aci/sc-m/synopsys/scmetro_tsmc_cl013g_rvt_tt_1p2v_25c.db'
+1
+read_db -container Ref "$FFLIB"
+Loading db file '/home/IC/tsmc_fb_cl013g_sc/aci/sc-m/synopsys/scmetro_tsmc_cl013g_rvt_ff_1p32v_m40c.db'
+1
+## Read Reference Design Files
+read_verilog -container Ref $designs
+No target library specified, default is WORK
+Initializing DesignWare ...
+Initialization Complete
+Loading verilog file '/home/IC/Projects/System/RTL/ALU/ALU.v'
+Loading verilog file '/home/IC/Projects/System/RTL/ASYNC_FIFO/ASYNC_FIFO.v'
+Loading verilog file '/home/IC/Projects/System/RTL/ASYNC_FIFO/DF_SYNC.v'
+Loading verilog file '/home/IC/Projects/System/RTL/ASYNC_FIFO/FIFO_MEM_CNTRL.v'
+Loading verilog file '/home/IC/Projects/System/RTL/ASYNC_FIFO/FIFO_RD.v'
+Loading verilog file '/home/IC/Projects/System/RTL/ASYNC_FIFO/FIFO_WR.v'
+Loading verilog file '/home/IC/Projects/System/RTL/ClkDiv/ClkDiv.v'
+Loading verilog file '/home/IC/Projects/System/RTL/CLK_GATE/CLK_GATE.v'
+Loading verilog file '/home/IC/Projects/System/RTL/DATA_SYNC/DATA_SYNC.v'
+Loading verilog file '/home/IC/Projects/System/RTL/MUX_Prescale/MUX_Prescale.v'
+Loading verilog file '/home/IC/Projects/System/RTL/PULSE_GEN/PULSE_GEN.v'
+Loading verilog file '/home/IC/Projects/System/RTL/RegFile/RegFile.v'
+Loading verilog file '/home/IC/Projects/System/RTL/RST_SYNC/RST_SYNC.v'
+Loading verilog file '/home/IC/Projects/System/RTL/SYS_CTRL/SYS_CTRL.v'
+Loading verilog file '/home/IC/Projects/System/RTL/UART/UART_RX/data_sampling.v'
+Loading verilog file '/home/IC/Projects/System/RTL/UART/UART_RX/Deserializer.v'
+Loading verilog file '/home/IC/Projects/System/RTL/UART/UART_RX/edge_bit_cnt.v'
+Loading verilog file '/home/IC/Projects/System/RTL/UART/UART_RX/FSM_RX.v'
+Loading verilog file '/home/IC/Projects/System/RTL/UART/UART_RX/Parity_chk.v'
+Loading verilog file '/home/IC/Projects/System/RTL/UART/UART_RX/stop_chk.v'
+Loading verilog file '/home/IC/Projects/System/RTL/UART/UART_RX/strt_chk.v'
+Loading verilog file '/home/IC/Projects/System/RTL/UART/UART_RX/UART_RX.v'
+Loading verilog file '/home/IC/Projects/System/RTL/UART/UART_TX/FSM_TX.v'
+Loading verilog file '/home/IC/Projects/System/RTL/UART/UART_TX/MUX.v'
+Loading verilog file '/home/IC/Projects/System/RTL/UART/UART_TX/Parity.v'
+Loading verilog file '/home/IC/Projects/System/RTL/UART/UART_TX/serializer.v'
+Loading verilog file '/home/IC/Projects/System/RTL/UART/UART_TX/UART_TX.v'
+Loading verilog file '/home/IC/Projects/System/RTL/UART/UART.v'
+Loading verilog file '/home/IC/Projects/System/RTL/SYS_TOP(DFT)/SYS_TOP.v'
+Loading verilog file '/home/IC/Projects/System/RTL/SYS_TOP(DFT)/mux2X1.v'
+1
+## set the top Reference Design 
+set_reference_design $top_module
+Reference design set to 'Ref:/WORK/SYS_TOP'
+1
+set_top $top_module
+Setting top design to 'Ref:/WORK/SYS_TOP'
+Status:   Elaborating design SYS_TOP   ...  
+Status:   Elaborating design UART   ...  
+Status:   Elaborating design UART_TX   ...  
+Status:   Elaborating design FSM_TX   ...  
+Status:   Elaborating design serializer   ...  
+Status:   Elaborating design Parity   ...  
+Status:   Elaborating design MUX   ...  
+Status:   Elaborating design UART_RX   ...  
+Status:   Elaborating design FSM_RX   ...  
+Status:   Elaborating design data_sampling   ...  
+Status:   Elaborating design edge_bit_cnt   ...  
+Status:   Elaborating design Deserializer   ...  
+Status:   Elaborating design Parity_chk   ...  
+Status:   Elaborating design strt_chk   ...  
+Status:   Elaborating design stop_chk   ...  
+Status:   Elaborating design SYS_CTRL  DATAWIDTH=8, FUN_WIDTH=4, DEPTH=16 ...  
+Information: Created design named 'SYS_CTRL_DATAWIDTH8_FUN_WIDTH4_DEPTH16'. (FE-LINK-13)
+Status:   Elaborating design RegFile  DATAWIDTH=8, DEPTH=16 ...  
+Information: Created design named 'RegFile_DATAWIDTH8_DEPTH16'. (FE-LINK-13)
+Status:   Elaborating design ALU  DATAWIDTH=8, FUN_WIDTH=4 ...  
+Information: Created design named 'ALU_DATAWIDTH8_FUN_WIDTH4'. (FE-LINK-13)
+Status:   Elaborating design ASYNC_FIFO  DATA_WIDTH=8 ...  
+Information: Created design named 'ASYNC_FIFO_DATA_WIDTH8'. (FE-LINK-13)
+Status:   Elaborating design FIFO_WR   ...  
+Status:   Elaborating design FIFO_RD   ...  
+Status:   Elaborating design DF_SYNC  NUM_STAGES=2, BUS_WIDTH=4 ...  
+Information: Created design named 'DF_SYNC_NUM_STAGES2_BUS_WIDTH4'. (FE-LINK-13)
+Status:   Elaborating design FIFO_MEM_CNTRL  DATA_WIDTH=8 ...  
+Information: Created design named 'FIFO_MEM_CNTRL_DATA_WIDTH8'. (FE-LINK-13)
+Status:   Elaborating design CLK_GATE   ...  
+Status:   Elaborating design MUX_Prescale   ...  
+Status:   Elaborating design ClkDiv  RATIO_DIV=3 ...  
+Information: Created design named 'ClkDiv_RATIO_DIV3'. (FE-LINK-13)
+Status:   Elaborating design ClkDiv  RATIO_DIV=8 ...  
+Information: Created design named 'ClkDiv_RATIO_DIV8'. (FE-LINK-13)
+Status:   Elaborating design DATA_SYNC  NUM_STAGES=2, BUS_WIDTH=8 ...  
+Information: Created design named 'DATA_SYNC_NUM_STAGES2_BUS_WIDTH8'. (FE-LINK-13)
+Status:   Elaborating design PULSE_GEN   ...  
+Status:   Elaborating design RST_SYNC  NUM_STAGES=2 ...  
+Information: Created design named 'RST_SYNC_NUM_STAGES2'. (FE-LINK-13)
+Status:   Elaborating design mux2X1   ...  
+Status:  Implementing inferred operators...
+
+************ Library Checking Summary ************
+Warning:  3 unlinked power cell(s) with unread pg pins.
+        Use 'report_libraries -defects all' for more details.
+**************************************************
+
+Top design successfully set to 'Ref:/WORK/SYS_TOP'
+Reference design set to 'Ref:/WORK/SYS_TOP'
+1
+######################## Implementation Container #########################
+## Read Implementation technology libraries
+read_db -container Imp "$SSLIB"
+Loading db file '/home/IC/tsmc_fb_cl013g_sc/aci/sc-m/synopsys/scmetro_tsmc_cl013g_rvt_ss_1p08v_125c.db'
+Created container 'Imp'
+Current container set to 'Imp'
+1
+read_db -container Imp "$TTLIB"
+Loading db file '/home/IC/tsmc_fb_cl013g_sc/aci/sc-m/synopsys/scmetro_tsmc_cl013g_rvt_tt_1p2v_25c.db'
+1
+read_db -container Imp "$FFLIB"
+Loading db file '/home/IC/tsmc_fb_cl013g_sc/aci/sc-m/synopsys/scmetro_tsmc_cl013g_rvt_ff_1p32v_m40c.db'
+1
+## Read Implementation Design Files
+read_verilog -netlist -container Imp "../../DFT/set_case_analysis_0/netlists/SYS_TOP.v"
+No target library specified, default is WORK
+Loading verilog file '/home/IC/Projects/System/Backend/DFT/set_case_analysis_0/netlists/SYS_TOP.v'
+1
+## set the top Implementation Design
+set_implementation_design SYS_TOP
+Implementation design set to 'Imp:/WORK/SYS_TOP'
+1
+set_top SYS_TOP
+Setting top design to 'Imp:/WORK/SYS_TOP'
+Status:  Implementing inferred operators...
+
+************ Library Checking Summary ************
+Warning:  3 unlinked power cell(s) with unread pg pins.
+        Use 'report_libraries -defects all' for more details.
+**************************************************
+
+Top design successfully set to 'Imp:/WORK/SYS_TOP'
+Implementation design set to 'Imp:/WORK/SYS_TOP'
+1
+set_dont_verify_points -type port Ref:/WORK/*/SO*
+Set don't verify point 'Ref:/WORK/SYS_TOP/SO[0]'
+Set don't verify point 'Ref:/WORK/SYS_TOP/SO[1]'
+Set don't verify point 'Ref:/WORK/SYS_TOP/SO[2]'
+Set don't verify point 'Ref:/WORK/SYS_TOP/SO[3]'
+1
+set_dont_verify_points -type port Imp:/WORK/*/SO*
+Set don't verify point 'Imp:/WORK/SYS_TOP/SO[0]'
+Set don't verify point 'Imp:/WORK/SYS_TOP/SO[1]'
+Set don't verify point 'Imp:/WORK/SYS_TOP/SO[2]'
+Set don't verify point 'Imp:/WORK/SYS_TOP/SO[3]'
+1
+set_constant Ref:/WORK/*/test_mode 0
+Set 'Ref:/WORK/SYS_TOP/test_mode' to constant 0
+1
+set_constant Imp:/WORK/*/test_mode 0
+Set 'Imp:/WORK/SYS_TOP/test_mode' to constant 0
+1
+set_constant Ref:/WORK/*/SE 0
+Set 'Ref:/WORK/SYS_TOP/SE' to constant 0
+1
+set_constant Imp:/WORK/*/SE 0
+Set 'Imp:/WORK/SYS_TOP/SE' to constant 0
+1
+## matching Compare points
+match
+Reference design is 'Ref:/WORK/SYS_TOP'
+Implementation design is 'Imp:/WORK/SYS_TOP'
+Status:  Checking designs...
+    Warning: 4 (12) undriven nets found in reference (implementation) design; see formality.log for list (FM-399)
+Status:  Building verification models...
+Status:  Processing Guide Commands...
+    Set 'Ref:/WORK/SYS_TOP/SE' to constant 0    
+    Set 'Imp:/WORK/SYS_TOP/SE' to constant 0    
+    Set 'Ref:/WORK/SYS_TOP/test_mode' to constant 1    
+    Set 'Imp:/WORK/SYS_TOP/test_mode' to constant 1    
+    Set 'Imp:/WORK/SYS_TOP/SE' to constant 0    ; previous value was also 0
+    Set 'Imp:/WORK/SYS_TOP/test_mode' to constant 1    ; previous value was also 1
+
+***************************** Guidance Summary *****************************
+                                         Status
+Command                 Accepted   Rejected  Unsupported  Unprocessed  Total
+----------------------------------------------------------------------------
+environment         :          2          0          0          0          2
+instance_map        :         30          0          0          0         30
+mark                :         24          0          0          0         24
+multiplier          :          2          0          0          0          2
+replace             :         13          0          0          0         13
+scan_input          :          2          0          0          0          2
+transformation
+   map              :         32          0          0          0         32
+   share            :          8          0          0          0          8
+uniquify            :         29          2          0          0         31
+ununiquify          :          1          0          0          0          1
+
+Note: If verification succeeds you can safely ignore unaccepted guidance commands.
+
+SVF files read:
+      ../../DFT/set_case_analysis_0/SYS_TOP.svf
+
+SVF files produced:
+  /home/IC/Projects/System/Backend/Formality/post-dft/formality_svf/
+    svf.txt
+****************************************************************************
+
+Status:  Matching...
+    
+*********************************** Matching Results ***********************************    
+ 364 Compare points matched by name    
+ 0 Compare points matched by signature analysis    
+ 0 Compare points matched by topology    
+ 5 Matched primary inputs, black-box outputs    
+ 0(0) Unmatched reference(implementation) compare points    
+ 0(0) Unmatched reference(implementation) primary inputs, black-box outputs    
+****************************************************************************************
+
+1
+## verify
+set successful [verify]
+Reference design is 'Ref:/WORK/SYS_TOP'
+Implementation design is 'Imp:/WORK/SYS_TOP'
+    
+*********************************** Matching Results ***********************************    
+ 364 Compare points matched by name    
+ 0 Compare points matched by signature analysis    
+ 0 Compare points matched by topology    
+ 5 Matched primary inputs, black-box outputs    
+ 0(0) Unmatched reference(implementation) compare points    
+ 0(0) Unmatched reference(implementation) primary inputs, black-box outputs    
+****************************************************************************************
+
+Status:  Verifying...
+
+***************************** Synopsys Auto Setup Summary ******************************
+
+!!! Synopsys Auto Setup Mode was enabled. !!!
+!!! Verification results are valid assuming the following setup constraints: !!!
+
+### RTL Interpretation Setup
+   set hdlin_ignore_parallel_case false
+   set hdlin_ignore_full_case false
+   set hdlin_error_on_mismatch_message false
+   set hdlin_ignore_embedded_configuration true
+
+### Undriven Signal Handling Setup
+   set verification_set_undriven_signals synthesis
+
+### Test Logic Setup
+   set verification_verify_directly_undriven_output false
+   Constants set on:
+     SYS_TOP/SE
+     SYS_TOP/test_mode
+   For details see report_dont_verify_points and report_constants
+
+
+For further details on Synopsys Auto Setup Mode: Type man synopsys_auto_setup
+****************************************************************************************
+
+
+********************************* Verification Results *********************************
+Verification SUCCEEDED
+   ATTENTION: synopsys_auto_setup mode was enabled.
+              See Synopsys Auto Setup Summary for details.
+----------------------------------------------------------
+ Reference design: Ref:/WORK/SYS_TOP
+ Implementation design: Imp:/WORK/SYS_TOP
+ 364 Passing compare points
+----------------------------------------------------------------------------------------
+Matched Compare Points     BBPin    Loop   BBNet     Cut    Port     DFF     LAT   TOTAL
+----------------------------------------------------------------------------------------
+Passing (equivalent)           0       0       0       0       3     360       1     364
+Failing (not equivalent)       0       0       0       0       0       0       0       0
+Not Compared
+  Don't verify                 0       0       0       0       4       0       0       4
+  Unread                       0       0       0       0       0       1       0       1
+****************************************************************************************
+1
+if {!$successful} {
+diagnose
+analyze_points -failing
+}
+report_passing_points > "reports/passing_points.rpt"
+report_failing_points > "reports/failing_points.rpt"
+report_aborted_points > "reports/aborted_points.rpt"
+report_unverified_points > "reports/unverified_points.rpt"
+start_gui

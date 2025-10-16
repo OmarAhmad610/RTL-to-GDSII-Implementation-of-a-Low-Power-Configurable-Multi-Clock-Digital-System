@@ -1,0 +1,81 @@
+ 
+****************************************
+Report : area
+Design : SYS_TOP
+Version: K-2015.06
+Date   : Tue Sep 30 22:40:55 2025
+****************************************
+
+Library(s) Used:
+
+    scmetro_tsmc_cl013g_rvt_ss_1p08v_125c (File: /home/IC/tsmc_fb_cl013g_sc/aci/sc-m/synopsys/scmetro_tsmc_cl013g_rvt_ss_1p08v_125c.db)
+
+Number of ports:                          750
+Number of nets:                          2662
+Number of cells:                         1881
+Number of combinational cells:           1471
+Number of sequential cells:               372
+Number of macros/black boxes:               0
+Number of buf/inv:                        273
+Number of references:                      16
+
+Combinational area:              13515.576436
+Buf/Inv area:                     1035.496022
+Noncombinational area:            9393.595987
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                 22909.172424
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area            Local cell area
+                                  -------------------  ----------------------------- 
+Hierarchical cell                 Absolute    Percent  Combi-      Noncombi-  Black-
+                                  Total       Total    national    national   boxes   Design
+--------------------------------  ----------  -------  ----------  ---------  ------  --------------------------------------
+SYS_TOP                           22909.1724    100.0     38.8311     0.0000  0.0000  SYS_TOP
+I0                                 3911.3508     17.1      7.0602     0.0000  0.0000  UART
+I0/I0                              1415.5701      6.2      7.0602     0.0000  0.0000  UART_TX
+I0/I0/I0                            278.8779      1.2    148.2642   130.6137  0.0000  FSM_TX
+I0/I0/I1                            669.5423      2.9    305.9420   363.6003  0.0000  serializer
+I0/I0/I2                            434.2023      1.9    201.2157   232.9866  0.0000  Parity
+I0/I0/I3                             25.8874      0.1     25.8874     0.0000  0.0000  MUX
+I0/I1                              2488.7205     10.9      7.0602     0.0000  0.0000  UART_RX
+I0/I1/I0                            707.1967      3.1    576.5830   130.6137  0.0000  FSM_RX
+I0/I1/I1                            580.1131      2.5    476.5635   103.5496  0.0000  data_sampling
+I0/I1/I2                            621.2976      2.7    385.9576   235.3400  0.0000  edge_bit_cnt
+I0/I1/I3                            449.4994      2.0    242.4002   207.0992  0.0000  Deserializer
+I0/I1/I4                            108.2564      0.5    108.2564     0.0000  0.0000  Parity_chk
+I0/I1/I5                              5.8835      0.0      5.8835     0.0000  0.0000  strt_chk
+I0/I1/I6                              9.4136      0.0      9.4136     0.0000  0.0000  stop_chk
+I1                                 1337.9079      5.8    716.6103   621.2976  0.0000  SYS_CTRL_DATAWIDTH8_FUN_WIDTH4_DEPTH16
+I10                                  57.6583      0.3      5.8835    51.7748  0.0000  PULSE_GEN
+I11                                  51.7748      0.2      0.0000    51.7748  0.0000  RST_SYNC_NUM_STAGES2_0
+I12                                  51.7748      0.2      0.0000    51.7748  0.0000  RST_SYNC_NUM_STAGES2_1
+I2                                 6087.0691     26.6   2540.4954  3546.5738  0.0000  RegFile_DATAWIDTH8_DEPTH16
+I3                                 5609.3289     24.5   1081.3873   440.0858  0.0000  ALU_DATAWIDTH8_FUN_WIDTH4
+I3/add_22                           231.8099      1.0    231.8099     0.0000  0.0000  ALU_DATAWIDTH8_FUN_WIDTH4_DW01_add_0
+I3/div_28                          1434.3973      6.3   1434.3973     0.0000  0.0000  ALU_DATAWIDTH8_FUN_WIDTH4_DW_div_uns_0
+I3/mult_26                         2155.7144      9.4   1914.4909     0.0000  0.0000  ALU_DATAWIDTH8_FUN_WIDTH4_DW02_mult_0
+I3/mult_26/FS_1                     241.2235      1.1    241.2235     0.0000  0.0000  ALU_DATAWIDTH8_FUN_WIDTH4_DW01_add_1
+I3/sub_24                           265.9342      1.2    265.9342     0.0000  0.0000  ALU_DATAWIDTH8_FUN_WIDTH4_DW01_sub_0
+I4                                 4054.9082     17.7      7.0602     0.0000  0.0000  ASYNC_FIFO_DATA_WIDTH8
+I4/U0                               368.3071      1.6    160.0312   208.2759  0.0000  FIFO_WR
+I4/U1                               368.3071      1.6    160.0312   208.2759  0.0000  FIFO_RD
+I4/U2                               207.0992      0.9      0.0000   207.0992  0.0000  DF_SYNC_NUM_STAGES2_BUS_WIDTH4_0
+I4/U3                               207.0992      0.9      0.0000   207.0992  0.0000  DF_SYNC_NUM_STAGES2_BUS_WIDTH4_1
+I4/U4                              2897.0354     12.6   1240.2418  1656.7936  0.0000  FIFO_MEM_CNTRL_DATA_WIDTH8
+I5                                   40.0078      0.2      0.0000    40.0078  0.0000  CLK_GATE
+I6                                   37.6544      0.2     37.6544     0.0000  0.0000  MUX_Prescale
+I7                                  316.5323      1.4    187.0953   129.4370  0.0000  ClkDiv_RATIO_DIV3
+I8                                  919.0027      4.0    461.2664   258.8740  0.0000  ClkDiv_RATIO_DIV8
+I8/add_13                            91.7826      0.4     91.7826     0.0000  0.0000  ClkDiv_RATIO_DIV8_DW01_inc_1
+I8/add_39                           107.0797      0.5    107.0797     0.0000  0.0000  ClkDiv_RATIO_DIV8_DW01_inc_0
+I9                                  395.3712      1.7     84.7224   310.6488  0.0000  DATA_SYNC_NUM_STAGES2_BUS_WIDTH8
+--------------------------------  ----------  -------  ----------  ---------  ------  --------------------------------------
+Total                                                  13515.5764  9393.5960  0.0000
+
+1

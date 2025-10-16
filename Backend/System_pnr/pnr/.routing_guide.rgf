@@ -1,0 +1,1827 @@
+routeGuideNet REF_CLK
+wire 28.085 42.025 0 42.025 H 0.5
+wire 0 42.025 0 50.1 V 0.5
+endRouteGuideNet
+routeGuideNet REF_CLK__L1_N0
+wire 28.495 42.845 26.035 42.845 H 0.5
+wire 26.035 42.845 26.035 36.285 V 0.5
+endRouteGuideNet
+routeGuideNet REF_CLK__L2_N0
+wire 26.445 37.105 8.405 37.105 H 0.5
+wire 8.405 37.105 8.405 47.765 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk
+wire 39.975 44.895 6.355 44.895 H 0.5
+wire 6.355 44.895 6.355 48.175 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L1_N0
+wire 45.305 42.025 42.435 42.025 H 0.5
+wire 42.435 42.025 42.435 44.075 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L2_N0
+wire 78.515 70.725 78.515 42.845 V 0.5
+wire 45.715 42.845 78.515 42.845 H 0.5
+wire 78.515 42.845 107.215 42.845 H 0.5
+wire 107.215 42.845 107.215 10.455 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L3_N1
+wire 119.515 90.815 80.565 90.815 H 0.5
+wire 80.565 90.815 80.565 71.545 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L3_N0
+wire 107.625 10.865 106.805 10.865 H 0.5
+wire 106.805 10.865 106.805 13.325 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L4_N0
+wire 119.925 89.995 83.025 89.995 H 0.5
+wire 83.025 89.995 83.025 96.555 V 0.5
+wire 139.605 85.075 119.925 85.075 H 0.5
+wire 119.925 85.075 119.925 89.995 V 0.5
+endRouteGuideNet
+routeGuideNet ALU_CLK
+wire 118.285 10.455 115.825 10.455 H 0.5
+wire 115.825 10.455 115.825 13.735 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L5_N1
+wire 149.855 70.725 149.855 84.255 V 0.5
+wire 140.015 84.255 149.855 84.255 H 0.5
+wire 149.855 84.255 157.645 84.255 H 0.5
+wire 157.645 84.255 157.645 105.165 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L5_N0
+wire 82.615 73.595 82.615 95.735 V 0.5
+wire 74.005 113.775 82.615 113.775 H 0.5
+wire 82.615 113.775 82.615 95.735 V 0.5
+wire 82.615 95.735 83.435 95.735 H 0.5
+endRouteGuideNet
+routeGuideNet ALU_CLK__L1_N0
+wire 138.375 25.215 118.695 25.215 H 0.5
+wire 118.695 25.215 118.695 10.865 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L6_N3
+wire 155.595 119.515 155.595 110.905 V 0.5
+wire 139.195 110.905 155.595 110.905 H 0.5
+wire 155.595 110.905 158.055 110.905 H 0.5
+wire 158.055 110.905 158.055 105.985 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L6_N2
+wire 150.265 71.545 150.265 70.725 V 0.5
+wire 135.095 50.635 150.265 50.635 H 0.5
+wire 150.265 50.635 150.265 70.725 V 0.5
+wire 150.265 70.725 164.615 70.725 H 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L6_N1
+wire 74.415 112.955 74.415 125.255 V 0.5
+wire 59.245 125.255 74.415 125.255 H 0.5
+wire 74.415 125.255 81.385 125.255 H 0.5
+wire 81.385 125.255 81.385 128.125 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L6_N0
+wire 83.025 72.775 83.025 64.985 V 0.5
+wire 65.805 64.985 83.025 64.985 H 0.5
+wire 83.025 64.985 107.215 64.985 H 0.5
+endRouteGuideNet
+routeGuideNet ALU_CLK__L2_N0
+wire 149.035 30.545 140.835 30.545 H 0.5
+wire 140.835 30.545 140.835 25.625 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L7_N7
+wire 156.005 118.695 156.005 128.125 V 0.5
+wire 154.775 128.125 156.005 128.125 H 0.5
+wire 156.005 128.125 183.885 128.125 H 0.5
+wire 183.885 128.125 183.885 136.735 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L7_N6
+wire 139.605 111.725 130.995 111.725 H 0.5
+wire 130.995 111.725 130.995 136.735 V 0.5
+wire 140.835 105.165 139.605 105.165 H 0.5
+wire 139.605 105.165 139.605 111.725 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L7_N5
+wire 165.025 71.545 165.025 82.205 V 0.5
+wire 151.905 82.205 165.025 82.205 H 0.5
+wire 165.025 82.205 186.345 82.205 H 0.5
+wire 186.345 82.205 186.345 99.425 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L7_N4
+wire 135.505 49.815 130.585 49.815 H 0.5
+wire 130.585 49.815 130.585 64.985 V 0.5
+wire 137.555 27.675 135.505 27.675 H 0.5
+wire 135.505 27.675 135.505 49.815 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L7_N3
+wire 82.615 116.645 82.615 128.945 V 0.5
+wire 81.795 128.945 82.615 128.945 H 0.5
+wire 82.615 128.945 95.325 128.945 H 0.5
+wire 95.325 128.945 95.325 133.865 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L7_N2
+wire 59.655 124.435 41.205 124.435 H 0.5
+wire 41.205 124.435 41.205 102.295 V 0.5
+wire 69.495 151.085 59.655 151.085 H 0.5
+wire 59.655 151.085 59.655 124.435 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L7_N1
+wire 107.625 65.805 98.195 65.805 H 0.5
+wire 98.195 65.805 98.195 36.285 V 0.5
+wire 109.675 90.815 107.625 90.815 H 0.5
+wire 107.625 90.815 107.625 65.805 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L7_N0
+wire 66.215 65.805 41.205 65.805 H 0.5
+wire 41.205 65.805 41.205 56.375 V 0.5
+wire 78.925 85.075 66.215 85.075 H 0.5
+wire 66.215 85.075 66.215 65.805 V 0.5
+endRouteGuideNet
+routeGuideNet ALU_CLK__L3_N0
+#Trunk_Term begin
+#Trunk ALU_CLK__L3_I0 Y 148.625 31.365
+#Trunk I3/ALU_OUT_reg\[5\] CK 157.645 42.025
+#Trunk I3/ALU_OUT_reg\[13\] CK 141.655 13.325
+#Trunk_Term end
+wire 156.825 33.415 158.055 33.415 H 0.5
+wire 158.055 33.415 158.055 36.285 V 0.5
+wire 156.825 33.415 156.825 27.675 V 0.5
+wire 158.055 39.155 157.645 39.155 H 0.5
+wire 157.645 39.155 157.645 42.025 V 0.5
+wire 158.055 39.155 158.055 36.285 V 0.5
+wire 128.125 13.325 141.655 13.325 H 0.5
+wire 143.705 13.325 141.655 13.325 H 0.5
+wire 143.705 13.325 145.755 13.325 H 0.5
+wire 145.755 13.325 145.755 16.195 V 0.5
+wire 148.625 24.805 148.625 31.365 V 0.5
+wire 148.625 24.805 148.625 21.935 V 0.5
+wire 148.625 24.805 154.775 24.805 H 0.5
+wire 145.755 16.195 148.625 16.195 H 0.5
+wire 148.625 16.195 148.625 21.935 V 0.5
+wire 154.775 24.805 156.825 24.805 H 0.5
+wire 156.825 24.805 156.825 27.675 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N15
+#Trunk_Term begin
+#Trunk I2/Reg_File_reg\[9\]\[0\] CK 147.395 136.735
+#Trunk I2/Reg_File_reg\[9\]\[7\] CK 154.775 142.475
+#Trunk I2/Reg_File_reg\[12\]\[1\] CK 154.365 116.645
+#Trunk_Term end
+wire 154.365 125.255 154.365 122.385 V 0.5
+wire 154.365 125.255 154.365 128.945 V 0.5
+wire 160.925 116.645 154.365 116.645 H 0.5
+wire 154.775 136.735 154.775 142.475 V 0.5
+wire 154.775 136.735 147.395 136.735 H 0.5
+wire 154.775 136.735 155.185 136.735 H 0.5
+wire 154.365 116.645 154.365 122.385 V 0.5
+wire 154.365 128.945 155.185 128.945 H 0.5
+wire 155.185 128.945 155.185 130.995 V 0.5
+wire 155.185 130.995 155.185 133.865 V 0.5
+wire 155.185 133.865 155.185 136.735 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N14
+#Trunk_Term begin
+#Trunk I2/Reg_File_reg\[9\]\[6\] CK 168.305 139.605
+#Trunk scan_ref_clk__L8_I14 Y 183.475 135.915
+#Trunk I2/Reg_File_reg\[8\]\[4\] CK 177.735 139.605
+#Trunk_Term end
+wire 168.305 133.865 172.815 133.865 H 0.5
+wire 172.815 133.865 172.815 130.995 V 0.5
+wire 168.305 133.865 168.305 139.605 V 0.5
+wire 177.735 142.475 177.735 139.605 V 0.5
+wire 178.965 130.995 178.965 135.915 V 0.5
+wire 178.965 130.995 172.815 130.995 H 0.5
+wire 177.735 139.605 178.965 139.605 H 0.5
+wire 178.965 139.605 178.965 136.735 V 0.5
+wire 178.965 136.735 178.965 135.915 V 0.5
+wire 183.475 135.915 178.965 135.915 H 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N13
+#Trunk_Term begin
+#Trunk I2/Reg_File_reg\[6\]\[7\] CK 113.775 130.995
+#Trunk scan_ref_clk__L8_I13 Y 130.585 135.915
+#Trunk_Term end
+wire 115.825 136.735 120.335 136.735 H 0.5
+wire 115.825 136.735 113.775 136.735 H 0.5
+wire 113.775 136.735 113.775 133.865 V 0.5
+wire 127.305 136.735 129.355 136.735 H 0.5
+wire 129.355 136.735 129.355 135.915 V 0.5
+wire 127.305 136.735 120.335 136.735 H 0.5
+wire 113.775 130.995 113.775 133.865 V 0.5
+wire 130.585 135.915 137.555 135.915 H 0.5
+wire 130.585 135.915 129.355 135.915 H 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N12
+#Trunk_Term begin
+#Trunk scan_ref_clk__L8_I12 Y 140.425 105.985
+#Trunk I2/Reg_File_reg\[4\]\[1\] CK 119.925 102.295
+#Trunk I2/Reg_File_reg\[15\]\[1\] CK 156.825 108.035
+#Trunk_Term end
+wire 130.175 119.515 126.895 119.515 H 0.5
+wire 130.175 119.515 142.885 119.515 H 0.5
+wire 149.445 108.035 156.825 108.035 H 0.5
+wire 149.445 108.035 149.445 113.775 V 0.5
+wire 149.445 108.035 145.345 108.035 H 0.5
+wire 119.925 113.775 119.925 102.295 V 0.5
+wire 119.925 113.775 126.895 113.775 H 0.5
+wire 126.895 113.775 126.895 116.645 V 0.5
+wire 126.895 119.515 126.895 116.645 V 0.5
+wire 140.425 105.985 145.345 105.985 H 0.5
+wire 142.885 119.515 149.445 119.515 H 0.5
+wire 149.445 119.515 149.445 113.775 V 0.5
+wire 145.345 108.035 145.345 105.985 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N11
+#Trunk_Term begin
+#Trunk scan_ref_clk__L8_I11 Y 151.495 83.025
+#Trunk I2/Reg_File_reg\[0\]\[5\] CK 168.715 79.335
+#Trunk_Term end
+wire 168.715 76.465 168.715 79.335 V 0.5
+wire 168.715 76.465 167.075 76.465 H 0.5
+wire 151.495 76.465 158.465 76.465 H 0.5
+wire 151.495 76.465 151.495 79.335 V 0.5
+wire 151.495 79.335 151.495 83.025 V 0.5
+wire 158.465 76.465 167.075 76.465 H 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N10
+#Trunk_Term begin
+#Trunk I2/Reg_File_reg\[15\]\[3\] CK 183.885 113.775
+#Trunk I2/Reg_File_reg\[12\]\[6\] CK 169.535 102.295
+#Trunk_Term end
+wire 170.355 99.425 170.355 93.685 V 0.5
+wire 170.355 99.425 169.535 99.425 H 0.5
+wire 169.535 99.425 169.535 102.295 V 0.5
+wire 185.935 102.295 183.885 102.295 H 0.5
+wire 185.935 102.295 185.935 100.245 V 0.5
+wire 179.375 90.815 183.065 90.815 H 0.5
+wire 179.375 90.815 175.275 90.815 H 0.5
+wire 183.885 108.035 183.885 113.775 V 0.5
+wire 183.885 108.035 183.885 105.165 V 0.5
+wire 186.755 96.555 185.935 96.555 H 0.5
+wire 185.935 96.555 185.935 100.245 V 0.5
+wire 186.755 96.555 186.755 90.815 V 0.5
+wire 169.535 102.295 169.535 108.035 V 0.5
+wire 170.355 93.685 175.275 93.685 H 0.5
+wire 175.275 93.685 175.275 90.815 V 0.5
+wire 183.885 102.295 183.885 105.165 V 0.5
+wire 186.755 90.815 183.065 90.815 H 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N9
+#Trunk_Term begin
+#Trunk I1/ALU_OUT_REG_reg\[5\] CK 142.065 36.285
+#Trunk I1/ALU_OUT_REG_reg\[10\] CK 127.305 24.805
+#Trunk_Term end
+wire 140.835 33.415 142.065 33.415 H 0.5
+wire 142.065 33.415 142.065 36.285 V 0.5
+wire 140.835 33.415 137.965 33.415 H 0.5
+wire 137.145 21.935 137.145 26.855 V 0.5
+wire 137.145 21.935 133.865 21.935 H 0.5
+wire 127.305 24.805 127.305 21.935 V 0.5
+wire 133.865 21.935 127.305 21.935 H 0.5
+wire 137.145 26.855 137.965 26.855 H 0.5
+wire 137.965 26.855 137.965 33.415 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N8
+#Trunk_Term begin
+#Trunk scan_ref_clk__L8_I8 Y 130.175 65.805
+#Trunk I2/RdData_reg\[5\] CK 140.835 67.855
+#Trunk I2/RdData_reg\[0\] CK 124.435 70.725
+#Trunk_Term end
+wire 140.835 76.465 140.835 67.855 V 0.5
+wire 140.835 76.465 135.505 76.465 H 0.5
+wire 130.175 70.725 132.635 70.725 H 0.5
+wire 132.635 70.725 132.635 73.595 V 0.5
+wire 130.175 70.725 124.435 70.725 H 0.5
+wire 130.175 70.725 130.175 65.805 V 0.5
+wire 132.635 73.595 135.505 73.595 H 0.5
+wire 135.505 73.595 135.505 76.465 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N7
+#Trunk_Term begin
+#Trunk scan_ref_clk__L8_I7 Y 82.205 117.465
+#Trunk I4/U4/MEM_reg\[3\]\[6\] CK 68.675 119.515
+#Trunk_Term end
+wire 68.675 122.385 68.675 119.515 V 0.5
+wire 69.085 110.905 71.135 110.905 H 0.5
+wire 71.135 110.905 71.135 105.165 V 0.5
+wire 69.085 110.905 69.085 113.775 V 0.5
+wire 87.535 119.515 84.255 119.515 H 0.5
+wire 87.535 119.515 87.535 113.775 V 0.5
+wire 87.535 108.035 87.535 113.775 V 0.5
+wire 87.535 108.035 80.975 108.035 H 0.5
+wire 68.675 119.515 69.085 119.515 H 0.5
+wire 69.085 119.515 69.085 113.775 V 0.5
+wire 71.135 105.165 72.365 105.165 H 0.5
+wire 72.365 105.165 72.365 102.295 V 0.5
+wire 72.365 102.295 80.975 102.295 H 0.5
+wire 80.975 102.295 80.975 108.035 V 0.5
+wire 82.205 117.465 84.255 117.465 H 0.5
+wire 84.255 117.465 84.255 119.515 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N6
+#Trunk_Term begin
+#Trunk I2/Reg_File_reg\[5\]\[6\] CK 104.345 148.215
+#Trunk I4/U4/MEM_reg\[5\]\[5\] CK 89.585 142.475
+#Trunk I2/Reg_File_reg\[5\]\[3\] CK 98.195 125.255
+#Trunk_Term end
+wire 99.015 119.515 98.195 119.515 H 0.5
+wire 98.195 119.515 98.195 125.255 V 0.5
+wire 98.195 148.215 104.345 148.215 H 0.5
+wire 98.195 148.215 98.195 142.475 V 0.5
+wire 94.505 142.475 98.195 142.475 H 0.5
+wire 94.505 142.475 89.585 142.475 H 0.5
+wire 94.505 142.475 94.505 136.735 V 0.5
+wire 98.195 130.995 94.915 130.995 H 0.5
+wire 94.915 130.995 94.915 133.865 V 0.5
+wire 98.195 130.995 98.195 125.255 V 0.5
+wire 94.505 136.735 94.915 136.735 H 0.5
+wire 94.915 136.735 94.915 134.685 V 0.5
+wire 94.915 134.685 94.915 133.865 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N5
+#Trunk_Term begin
+#Trunk I4/U4/MEM_reg\[2\]\[7\] CK 52.685 108.035
+#Trunk I4/U4/MEM_reg\[4\]\[0\] CK 44.485 116.645
+#Trunk I4/U4/MEM_reg\[3\]\[1\] CK 44.895 87.945
+#Trunk_Term end
+wire 40.795 105.165 44.485 105.165 H 0.5
+wire 44.485 105.165 44.485 108.035 V 0.5
+wire 40.795 105.165 40.795 101.475 V 0.5
+wire 40.795 99.425 39.565 99.425 H 0.5
+wire 39.565 99.425 39.565 93.685 V 0.5
+wire 40.795 99.425 40.795 101.475 V 0.5
+wire 39.565 87.945 44.895 87.945 H 0.5
+wire 39.565 87.945 39.565 90.815 V 0.5
+wire 53.095 87.945 44.895 87.945 H 0.5
+wire 39.565 90.815 39.565 93.685 V 0.5
+wire 44.485 110.905 44.485 116.645 V 0.5
+wire 44.485 110.905 44.485 108.035 V 0.5
+wire 52.685 108.035 44.485 108.035 H 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N4
+#Trunk_Term begin
+#Trunk scan_ref_clk__L8_I4 Y 69.085 151.905
+#Trunk I4/U4/MEM_reg\[5\]\[0\] CK 50.225 136.735
+#Trunk_Term end
+wire 56.375 148.215 58.835 148.215 H 0.5
+wire 58.835 148.215 58.835 151.085 V 0.5
+wire 56.375 148.215 56.375 142.475 V 0.5
+wire 58.425 136.735 58.425 139.605 V 0.5
+wire 58.425 136.735 55.555 136.735 H 0.5
+wire 42.845 136.735 50.225 136.735 H 0.5
+wire 50.225 136.735 55.555 136.735 H 0.5
+wire 56.375 142.475 58.425 142.475 H 0.5
+wire 58.425 142.475 58.425 139.605 V 0.5
+wire 58.835 151.085 69.085 151.085 H 0.5
+wire 69.085 151.905 69.085 151.085 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N3
+#Trunk_Term begin
+#Trunk I9/in_reg_reg\[1\] CK 88.355 39.155
+#Trunk I9/sync_bus_reg\[4\] CK 110.085 27.675
+#Trunk I9/sync_bus_reg\[6\] CK 97.785 42.025
+#Trunk_Term end
+wire 97.785 39.155 97.785 42.025 V 0.5
+wire 97.785 39.155 97.785 37.105 V 0.5
+wire 97.785 39.155 88.355 39.155 H 0.5
+wire 102.295 53.505 97.785 53.505 H 0.5
+wire 97.785 53.505 97.785 42.025 V 0.5
+wire 97.785 37.105 99.835 37.105 H 0.5
+wire 99.835 37.105 99.835 33.415 V 0.5
+wire 99.835 33.415 110.085 33.415 H 0.5
+wire 110.085 33.415 110.085 27.675 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N2
+#Trunk_Term begin
+#Trunk I2/Reg_File_reg\[4\]\[3\] CK 106.395 110.905
+#Trunk I2/Reg_File_reg\[3\]\[1\] CK 112.135 82.205
+#Trunk_Term end
+wire 110.495 102.295 111.725 102.295 H 0.5
+wire 111.725 102.295 111.725 96.555 V 0.5
+wire 110.495 102.295 110.495 105.165 V 0.5
+wire 109.265 87.945 111.315 87.945 H 0.5
+wire 111.315 87.945 111.315 85.075 V 0.5
+wire 109.265 87.945 109.265 89.995 V 0.5
+wire 109.265 93.685 109.265 89.995 V 0.5
+wire 109.265 93.685 111.725 93.685 H 0.5
+wire 106.395 110.905 110.495 110.905 H 0.5
+wire 110.495 110.905 110.495 105.165 V 0.5
+wire 111.315 85.075 112.135 85.075 H 0.5
+wire 112.135 85.075 112.135 82.205 V 0.5
+wire 111.725 96.555 111.725 93.685 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N1
+#Trunk_Term begin
+#Trunk scan_ref_clk__L8_I1 Y 40.795 55.555
+#Trunk I4/U2/sync_reg_reg\[1\]\[0\] CK 21.935 56.375
+#Trunk_Term end
+wire 21.935 67.855 21.935 56.375 V 0.5
+wire 34.645 59.245 33.415 59.245 H 0.5
+wire 33.415 59.245 33.415 56.375 V 0.5
+wire 34.645 59.245 40.795 59.245 H 0.5
+wire 28.085 56.375 21.935 56.375 H 0.5
+wire 28.085 56.375 33.415 56.375 H 0.5
+wire 40.795 55.555 40.795 59.245 V 0.5
+wire 40.795 59.245 51.865 59.245 H 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N0
+#Trunk_Term begin
+#Trunk scan_ref_clk__L8_I0 Y 78.515 84.255
+#Trunk I4/U0/wptr_gray_reg\[3\] CK 55.965 73.595
+#Trunk I4/U0/wptr_reg\[2\] CK 69.085 70.725
+#Trunk I4/U4/MEM_reg\[3\]\[3\] CK 77.695 87.945
+#Trunk_Term end
+wire 77.695 84.255 78.515 84.255 H 0.5
+wire 77.695 84.255 77.695 87.945 V 0.5
+wire 77.695 84.255 68.675 84.255 H 0.5
+wire 78.925 90.815 77.695 90.815 H 0.5
+wire 77.695 90.815 77.695 87.945 V 0.5
+wire 97.785 70.725 69.085 70.725 H 0.5
+wire 67.035 73.595 69.085 73.595 H 0.5
+wire 69.085 73.595 69.085 70.725 V 0.5
+wire 67.035 73.595 55.965 73.595 H 0.5
+wire 67.035 73.595 67.035 79.335 V 0.5
+wire 67.035 79.335 68.675 79.335 H 0.5
+wire 68.675 79.335 68.675 82.205 V 0.5
+wire 68.675 82.205 68.675 84.255 V 0.5
+endRouteGuideNet
+routeGuideNet UART_CLK
+wire 19.475 42.025 0 42.025 H 0.5
+wire 0 42.025 0 60.1 V 0.5
+endRouteGuideNet
+routeGuideNet UART_CLK__L1_N0
+wire 26.855 33.415 19.885 33.415 H 0.5
+wire 19.885 33.415 19.885 42.845 V 0.5
+endRouteGuideNet
+routeGuideNet UART_CLK__L2_N0
+wire 27.265 32.595 9.225 32.595 H 0.5
+wire 9.225 32.595 9.225 53.505 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk
+wire 15.375 47.765 10.045 47.765 H 0.5
+wire 10.045 47.765 10.045 54.325 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L1_N0
+wire 41.615 73.595 41.615 50.635 V 0.5
+wire 17.015 48.585 41.615 48.585 H 0.5
+wire 41.615 48.585 41.615 50.635 V 0.5
+wire 41.615 50.635 71.545 50.635 H 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L2_N0
+wire 43.665 72.775 33.415 72.775 H 0.5
+wire 33.415 72.775 33.415 44.895 V 0.5
+endRouteGuideNet
+routeGuideNet I8/div_clk_reg
+wire 70.315 44.895 64.575 44.895 H 0.5
+wire 64.575 44.895 64.575 49.815 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L3_N0
+wire 35.465 44.075 35.465 48.175 V 0.5
+wire 10.455 56.375 35.465 56.375 H 0.5
+wire 35.465 56.375 35.465 48.175 V 0.5
+wire 35.465 48.175 40.795 48.175 H 0.5
+endRouteGuideNet
+routeGuideNet I8/div_clk_reg__L1_N0
+wire 82.615 55.965 71.955 55.965 H 0.5
+wire 71.955 55.965 71.955 44.075 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L4_N0
+wire 61.705 48.175 43.255 48.175 H 0.5
+wire 43.255 48.175 43.255 48.585 V 0.5
+endRouteGuideNet
+routeGuideNet I7/div_clk_reg
+#Trunk_Term begin
+#Trunk I7/div_clk_reg_reg Q 17.425 55.555
+#Trunk I7/U32 B 29.315 48.175
+#Trunk_Term end
+wire 17.425 55.555 29.315 55.555 H 0.5
+wire 29.315 55.555 29.315 48.175 V 0.5
+endRouteGuideNet
+routeGuideNet TX_CLK
+wire 82.205 62.115 79.745 62.115 H 0.5
+wire 79.745 62.115 79.745 55.555 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L5_N0
+wire 79.745 50.635 64.165 50.635 H 0.5
+wire 64.165 50.635 64.165 48.585 V 0.5
+endRouteGuideNet
+routeGuideNet RX_CLK
+wire 33.415 47.765 32.185 47.765 H 0.5
+wire 32.185 47.765 32.185 48.585 V 0.5
+endRouteGuideNet
+routeGuideNet TX_CLK__L1_N0
+wire 83.845 61.295 51.455 61.295 H 0.5
+wire 51.455 61.295 51.455 56.375 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L6_N0
+wire 65.395 56.375 65.395 50.635 V 0.5
+wire 56.785 50.635 65.395 50.635 H 0.5
+wire 65.395 50.635 80.155 50.635 H 0.5
+wire 80.155 50.635 80.155 49.815 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk
+wire 38.335 42.025 32.595 42.025 H 0.5
+wire 32.595 42.025 32.595 48.585 V 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk
+wire 52.685 56.375 52.275 56.375 H 0.5
+wire 52.275 56.375 52.275 55.555 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L7_N1
+wire 69.085 10.455 67.855 10.455 H 0.5
+wire 67.855 10.455 67.855 55.555 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L7_N0
+wire 56.375 49.815 31.365 49.815 H 0.5
+wire 31.365 49.815 31.365 47.765 V 0.5
+wire 80.565 56.375 56.375 56.375 H 0.5
+wire 56.375 56.375 56.375 49.815 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk__L1_N0
+wire 49.815 19.475 39.975 19.475 H 0.5
+wire 39.975 19.475 39.975 42.845 V 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk__L1_N0
+wire 61.295 99.835 54.325 99.835 H 0.5
+wire 54.325 99.835 54.325 55.555 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L8_N0
+wire 89.995 50.635 71.545 50.635 H 0.5
+wire 71.545 50.635 71.545 9.635 V 0.5
+endRouteGuideNet
+routeGuideNet TX_CLK
+wire 82.205 62.115 79.745 62.115 H 0.5
+wire 79.745 62.115 79.745 55.555 V 0.5
+endRouteGuideNet
+routeGuideNet RX_CLK
+wire 33.415 47.765 32.185 47.765 H 0.5
+wire 32.185 47.765 32.185 48.585 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk__L2_N0
+wire 52.275 19.885 41.205 19.885 H 0.5
+wire 41.205 19.885 41.205 19.065 V 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk__L2_N0
+wire 63.755 100.245 34.235 100.245 H 0.5
+wire 34.235 100.245 34.235 96.555 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L9_N0
+wire 92.455 49.815 67.035 49.815 H 0.5
+wire 67.035 49.815 67.035 87.945 V 0.5
+endRouteGuideNet
+routeGuideNet TX_CLK__L1_N0
+wire 83.845 61.295 51.455 61.295 H 0.5
+wire 51.455 61.295 51.455 56.375 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk
+wire 38.335 42.025 32.595 42.025 H 0.5
+wire 32.595 42.025 32.595 48.585 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk__L3_N0
+wire 41.615 19.885 29.315 19.885 H 0.5
+wire 29.315 19.885 29.315 24.805 V 0.5
+wire 70.725 16.195 41.615 16.195 H 0.5
+wire 41.615 16.195 41.615 19.885 V 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk__L3_N0
+wire 33.825 95.735 18.655 95.735 H 0.5
+wire 18.655 95.735 18.655 119.515 V 0.5
+wire 46.535 70.725 33.825 70.725 H 0.5
+wire 33.825 70.725 33.825 95.735 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L10_N0
+wire 69.495 88.765 54.735 88.765 H 0.5
+wire 54.735 88.765 54.735 47.765 V 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk
+wire 52.685 56.375 52.275 56.375 H 0.5
+wire 52.275 56.375 52.275 55.555 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk__L1_N0
+wire 49.815 19.475 39.975 19.475 H 0.5
+wire 39.975 19.475 39.975 42.845 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk__L4_N1
+#Trunk_Term begin
+#Trunk scan_RX_clk__L4_I1 Y 70.315 15.375
+#Trunk I0/I1/I2/edge_cnt_reg\[4\] CK 85.895 13.325
+#Trunk I0/I1/I3/P_DATA_reg\[5\] CK 91.225 7.585
+#Trunk_Term end
+wire 91.225 7.585 85.895 7.585 H 0.5
+wire 91.225 7.585 98.605 7.585 H 0.5
+wire 85.895 13.325 85.895 7.585 V 0.5
+wire 79.745 7.585 70.315 7.585 H 0.5
+wire 79.745 7.585 85.895 7.585 H 0.5
+wire 70.315 15.375 70.315 7.585 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk__L4_N0
+#Trunk_Term begin
+#Trunk scan_RX_clk__L4_I0 Y 28.905 25.625
+#Trunk I0/I1/I0/C_S_reg\[3\] CK 13.325 21.935
+#Trunk I0/I1/I2/edge_cnt_reg\[0\] CK 35.465 10.455
+#Trunk_Term end
+wire 35.465 10.455 26.855 10.455 H 0.5
+wire 35.465 10.455 44.485 10.455 H 0.5
+wire 28.905 25.625 26.855 25.625 H 0.5
+wire 26.855 25.625 26.855 13.325 V 0.5
+wire 26.855 13.325 26.855 10.455 V 0.5
+wire 23.165 7.585 15.785 7.585 H 0.5
+wire 23.165 7.585 26.855 7.585 H 0.5
+wire 26.855 7.585 26.855 10.455 V 0.5
+wire 15.785 10.455 13.325 10.455 H 0.5
+wire 13.325 10.455 13.325 16.195 V 0.5
+wire 15.785 10.455 15.785 7.585 V 0.5
+wire 13.325 21.935 13.325 19.065 V 0.5
+wire 13.325 19.065 13.325 16.195 V 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk__L4_N1
+#Trunk_Term begin
+#Trunk scan_TX_clk__L4_I1 Y 46.945 71.545
+#Trunk I0/I0/I0/C_S_reg\[1\] CK 20.295 99.425
+#Trunk I10/PG_reg CK 17.425 70.725
+#Trunk I4/U3/sync_reg_reg\[2\]\[0\] CK 45.305 76.465
+#Trunk_Term end
+wire 30.135 70.725 38.745 70.725 H 0.5
+wire 30.135 70.725 30.135 73.595 V 0.5
+wire 30.135 70.725 28.905 70.725 H 0.5
+wire 45.305 71.545 46.945 71.545 H 0.5
+wire 45.305 71.545 45.305 76.465 V 0.5
+wire 45.305 71.545 45.305 70.725 V 0.5
+wire 29.315 76.465 29.315 82.205 V 0.5
+wire 29.315 76.465 30.135 76.465 H 0.5
+wire 30.135 76.465 30.135 73.595 V 0.5
+wire 25.625 70.725 17.425 70.725 H 0.5
+wire 25.625 70.725 28.905 70.725 H 0.5
+wire 20.295 99.425 25.215 99.425 H 0.5
+wire 25.215 99.425 25.215 96.555 V 0.5
+wire 25.215 96.555 26.855 96.555 H 0.5
+wire 26.855 96.555 26.855 90.815 V 0.5
+wire 26.855 90.815 28.085 90.815 H 0.5
+wire 28.085 90.815 28.085 85.075 V 0.5
+wire 28.085 85.075 29.315 85.075 H 0.5
+wire 29.315 85.075 29.315 82.205 V 0.5
+wire 38.745 70.725 45.305 70.725 H 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk__L4_N0
+#Trunk_Term begin
+#Trunk scan_TX_clk__L4_I0 Y 19.065 118.695
+#Trunk I0/I0/I0/C_S_reg\[2\] CK 10.455 105.165
+#Trunk I0/I0/I1/in_reg_reg\[4\] CK 26.855 136.735
+#Trunk I0/I0/I1/ser_data_reg CK 10.455 142.475
+#Trunk_Term end
+wire 20.295 118.695 26.035 118.695 H 0.5
+wire 26.035 118.695 26.035 116.645 V 0.5
+wire 20.295 118.695 20.295 122.385 V 0.5
+wire 20.295 118.695 19.065 118.695 H 0.5
+wire 25.215 128.125 25.215 130.995 V 0.5
+wire 25.215 128.125 20.295 128.125 H 0.5
+wire 28.905 102.295 24.805 102.295 H 0.5
+wire 28.905 102.295 28.905 108.035 V 0.5
+wire 10.455 105.165 21.935 105.165 H 0.5
+wire 10.455 130.995 10.455 142.475 V 0.5
+wire 10.455 130.995 18.245 130.995 H 0.5
+wire 18.245 130.995 18.245 128.125 V 0.5
+wire 18.245 128.125 20.295 128.125 H 0.5
+wire 20.295 122.385 20.295 128.125 V 0.5
+wire 21.935 105.165 24.805 105.165 H 0.5
+wire 24.805 105.165 24.805 102.295 V 0.5
+wire 25.215 130.995 26.855 130.995 H 0.5
+wire 26.855 130.995 26.855 136.735 V 0.5
+wire 26.035 110.905 28.905 110.905 H 0.5
+wire 28.905 110.905 28.905 108.035 V 0.5
+wire 26.035 110.905 26.035 116.645 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L11_N0
+wire 57.195 48.585 47.355 48.585 H 0.5
+wire 47.355 48.585 47.355 50.635 V 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk__L1_N0
+wire 61.295 99.835 54.325 99.835 H 0.5
+wire 54.325 99.835 54.325 55.555 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk__L2_N0
+wire 52.275 19.885 41.205 19.885 H 0.5
+wire 41.205 19.885 41.205 19.065 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L12_N0
+#Trunk_Term begin
+#Trunk scan_UART_clk__L12_I0 Y 46.945 49.815
+#Trunk I7/flag_reg CK 20.705 53.505
+#Trunk I8/counter_reg\[4\] CK 79.335 59.245
+#Trunk_Term end
+wire 79.335 53.505 79.335 59.245 V 0.5
+wire 68.265 59.245 68.265 53.505 V 0.5
+wire 68.265 59.245 70.315 59.245 H 0.5
+wire 46.945 53.505 23.165 53.505 H 0.5
+wire 46.945 53.505 46.945 49.815 V 0.5
+wire 46.945 53.505 68.265 53.505 H 0.5
+wire 20.705 53.505 23.165 53.505 H 0.5
+wire 79.335 59.245 70.315 59.245 H 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk__L2_N0
+wire 63.755 100.245 34.235 100.245 H 0.5
+wire 34.235 100.245 34.235 96.555 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk__L3_N0
+wire 41.615 19.885 29.315 19.885 H 0.5
+wire 29.315 19.885 29.315 24.805 V 0.5
+wire 70.725 16.195 41.615 16.195 H 0.5
+wire 41.615 16.195 41.615 19.885 V 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk__L3_N0
+wire 33.825 95.735 18.655 95.735 H 0.5
+wire 18.655 95.735 18.655 119.515 V 0.5
+wire 46.535 70.725 33.825 70.725 H 0.5
+wire 33.825 70.725 33.825 95.735 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk__L4_N1
+#Trunk_Term begin
+#Trunk scan_RX_clk__L4_I1 Y 70.315 15.375
+#Trunk I0/I1/I2/edge_cnt_reg\[4\] CK 85.895 13.325
+#Trunk I0/I1/I3/P_DATA_reg\[5\] CK 91.225 7.585
+#Trunk_Term end
+wire 91.225 7.585 85.895 7.585 H 0.5
+wire 91.225 7.585 98.605 7.585 H 0.5
+wire 85.895 13.325 85.895 7.585 V 0.5
+wire 79.745 7.585 70.315 7.585 H 0.5
+wire 79.745 7.585 85.895 7.585 H 0.5
+wire 70.315 15.375 70.315 7.585 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk__L4_N0
+#Trunk_Term begin
+#Trunk scan_RX_clk__L4_I0 Y 28.905 25.625
+#Trunk I0/I1/I0/C_S_reg\[3\] CK 13.325 21.935
+#Trunk I0/I1/I2/edge_cnt_reg\[0\] CK 35.465 10.455
+#Trunk_Term end
+wire 35.465 10.455 26.855 10.455 H 0.5
+wire 35.465 10.455 44.485 10.455 H 0.5
+wire 28.905 25.625 26.855 25.625 H 0.5
+wire 26.855 25.625 26.855 13.325 V 0.5
+wire 26.855 13.325 26.855 10.455 V 0.5
+wire 23.165 7.585 15.785 7.585 H 0.5
+wire 23.165 7.585 26.855 7.585 H 0.5
+wire 26.855 7.585 26.855 10.455 V 0.5
+wire 15.785 10.455 13.325 10.455 H 0.5
+wire 13.325 10.455 13.325 16.195 V 0.5
+wire 15.785 10.455 15.785 7.585 V 0.5
+wire 13.325 21.935 13.325 19.065 V 0.5
+wire 13.325 19.065 13.325 16.195 V 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk__L4_N1
+#Trunk_Term begin
+#Trunk scan_TX_clk__L4_I1 Y 46.945 71.545
+#Trunk I0/I0/I0/C_S_reg\[1\] CK 20.295 99.425
+#Trunk I10/PG_reg CK 17.425 70.725
+#Trunk I4/U3/sync_reg_reg\[2\]\[0\] CK 45.305 76.465
+#Trunk_Term end
+wire 30.135 70.725 38.745 70.725 H 0.5
+wire 30.135 70.725 30.135 73.595 V 0.5
+wire 30.135 70.725 28.905 70.725 H 0.5
+wire 45.305 71.545 46.945 71.545 H 0.5
+wire 45.305 71.545 45.305 76.465 V 0.5
+wire 45.305 71.545 45.305 70.725 V 0.5
+wire 29.315 76.465 29.315 82.205 V 0.5
+wire 29.315 76.465 30.135 76.465 H 0.5
+wire 30.135 76.465 30.135 73.595 V 0.5
+wire 25.625 70.725 17.425 70.725 H 0.5
+wire 25.625 70.725 28.905 70.725 H 0.5
+wire 20.295 99.425 25.215 99.425 H 0.5
+wire 25.215 99.425 25.215 96.555 V 0.5
+wire 25.215 96.555 26.855 96.555 H 0.5
+wire 26.855 96.555 26.855 90.815 V 0.5
+wire 26.855 90.815 28.085 90.815 H 0.5
+wire 28.085 90.815 28.085 85.075 V 0.5
+wire 28.085 85.075 29.315 85.075 H 0.5
+wire 29.315 85.075 29.315 82.205 V 0.5
+wire 38.745 70.725 45.305 70.725 H 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk__L4_N0
+#Trunk_Term begin
+#Trunk scan_TX_clk__L4_I0 Y 19.065 118.695
+#Trunk I0/I0/I0/C_S_reg\[2\] CK 10.455 105.165
+#Trunk I0/I0/I1/in_reg_reg\[4\] CK 26.855 136.735
+#Trunk I0/I0/I1/ser_data_reg CK 10.455 142.475
+#Trunk_Term end
+wire 20.295 118.695 26.035 118.695 H 0.5
+wire 26.035 118.695 26.035 116.645 V 0.5
+wire 20.295 118.695 20.295 122.385 V 0.5
+wire 20.295 118.695 19.065 118.695 H 0.5
+wire 25.215 128.125 25.215 130.995 V 0.5
+wire 25.215 128.125 20.295 128.125 H 0.5
+wire 28.905 102.295 24.805 102.295 H 0.5
+wire 28.905 102.295 28.905 108.035 V 0.5
+wire 10.455 105.165 21.935 105.165 H 0.5
+wire 10.455 130.995 10.455 142.475 V 0.5
+wire 10.455 130.995 18.245 130.995 H 0.5
+wire 18.245 130.995 18.245 128.125 V 0.5
+wire 18.245 128.125 20.295 128.125 H 0.5
+wire 20.295 122.385 20.295 128.125 V 0.5
+wire 21.935 105.165 24.805 105.165 H 0.5
+wire 24.805 105.165 24.805 102.295 V 0.5
+wire 25.215 130.995 26.855 130.995 H 0.5
+wire 26.855 130.995 26.855 136.735 V 0.5
+wire 26.035 110.905 28.905 110.905 H 0.5
+wire 28.905 110.905 28.905 108.035 V 0.5
+wire 26.035 110.905 26.035 116.645 V 0.5
+endRouteGuideNet
+routeGuideNet scan_clk
+wire 7.995 87.945 0 87.945 H 0.5
+wire 0 87.945 0 90.1 V 0.5
+endRouteGuideNet
+routeGuideNet scan_clk__L1_N0
+wire 8.405 125.255 8.405 88.765 V 0.5
+wire 14.965 53.505 8.405 53.505 H 0.5
+wire 8.405 53.505 8.405 88.765 V 0.5
+wire 19.885 44.895 14.965 44.895 H 0.5
+wire 14.965 44.895 14.965 53.505 V 0.5
+endRouteGuideNet
+routeGuideNet scan_clk__L2_N2
+wire 10.865 124.435 6.355 124.435 H 0.5
+wire 6.355 124.435 6.355 93.685 V 0.5
+endRouteGuideNet
+routeGuideNet scan_clk__L2_N1
+wire 22.345 44.075 6.355 44.075 H 0.5
+wire 6.355 44.075 6.355 13.325 V 0.5
+endRouteGuideNet
+routeGuideNet scan_clk__L2_N0
+wire 15.375 53.095 7.175 53.095 H 0.5
+wire 7.175 53.095 7.175 53.915 V 0.5
+endRouteGuideNet
+routeGuideNet scan_clk__L3_N1
+wire 26.445 44.895 8.815 44.895 H 0.5
+wire 8.815 44.895 8.815 94.505 V 0.5
+endRouteGuideNet
+routeGuideNet scan_clk__L3_N0
+wire 19.065 36.285 8.815 36.285 H 0.5
+wire 8.815 36.285 8.815 14.145 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk
+wire 15.375 47.765 10.045 47.765 H 0.5
+wire 10.045 47.765 10.045 54.325 V 0.5
+endRouteGuideNet
+routeGuideNet scan_clk__L4_N1
+wire 28.905 44.075 12.915 44.075 H 0.5
+wire 12.915 44.075 12.915 13.325 V 0.5
+endRouteGuideNet
+routeGuideNet scan_clk__L4_N0
+wire 47.765 99.425 21.525 99.425 H 0.5
+wire 21.525 99.425 21.525 37.105 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L1_N0
+wire 41.615 73.595 41.615 50.635 V 0.5
+wire 17.015 48.585 41.615 48.585 H 0.5
+wire 41.615 48.585 41.615 50.635 V 0.5
+wire 41.615 50.635 71.545 50.635 H 0.5
+endRouteGuideNet
+routeGuideNet scan_clk__L5_N1
+wire 27.265 39.155 15.375 39.155 H 0.5
+wire 15.375 39.155 15.375 14.145 V 0.5
+endRouteGuideNet
+routeGuideNet scan_clk__L5_N0
+wire 50.225 100.245 27.675 100.245 H 0.5
+wire 27.675 100.245 27.675 133.865 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L2_N0
+wire 43.665 72.775 33.415 72.775 H 0.5
+wire 33.415 72.775 33.415 44.895 V 0.5
+endRouteGuideNet
+routeGuideNet I8/div_clk_reg
+wire 70.315 44.895 64.575 44.895 H 0.5
+wire 64.575 44.895 64.575 49.815 V 0.5
+endRouteGuideNet
+routeGuideNet scan_clk__L6_N1
+wire 54.325 99.425 29.725 99.425 H 0.5
+wire 29.725 99.425 29.725 38.335 V 0.5
+endRouteGuideNet
+routeGuideNet scan_clk__L6_N0
+wire 30.135 134.685 12.915 134.685 H 0.5
+wire 12.915 134.685 12.915 93.685 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L3_N0
+wire 35.465 44.075 35.465 48.175 V 0.5
+wire 10.455 56.375 35.465 56.375 H 0.5
+wire 35.465 56.375 35.465 48.175 V 0.5
+wire 35.465 48.175 40.795 48.175 H 0.5
+endRouteGuideNet
+routeGuideNet I8/div_clk_reg__L1_N0
+wire 82.615 55.965 71.955 55.965 H 0.5
+wire 71.955 55.965 71.955 44.075 V 0.5
+endRouteGuideNet
+routeGuideNet scan_clk__L7_N1
+wire 56.785 100.245 21.115 100.245 H 0.5
+wire 21.115 100.245 21.115 133.865 V 0.5
+endRouteGuideNet
+routeGuideNet scan_clk__L7_N0
+wire 15.375 94.505 13.735 94.505 H 0.5
+wire 13.735 94.505 13.735 47.765 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L4_N0
+wire 61.705 48.175 43.255 48.175 H 0.5
+wire 43.255 48.175 43.255 48.585 V 0.5
+endRouteGuideNet
+routeGuideNet I7/div_clk_reg
+#Trunk_Term begin
+#Trunk I7/div_clk_reg_reg Q 17.425 55.555
+#Trunk I7/U32 B 29.315 48.175
+#Trunk_Term end
+wire 17.425 55.555 29.315 55.555 H 0.5
+wire 29.315 55.555 29.315 48.175 V 0.5
+endRouteGuideNet
+routeGuideNet TX_CLK
+wire 82.205 62.115 79.745 62.115 H 0.5
+wire 79.745 62.115 79.745 55.555 V 0.5
+endRouteGuideNet
+routeGuideNet scan_clk__L8_N1
+wire 23.575 134.685 7.585 134.685 H 0.5
+wire 7.585 134.685 7.585 90.815 V 0.5
+endRouteGuideNet
+routeGuideNet scan_clk__L8_N0
+wire 14.145 47.355 10.455 47.355 H 0.5
+wire 10.455 47.355 10.455 48.175 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L5_N0
+wire 79.745 50.635 64.165 50.635 H 0.5
+wire 64.165 50.635 64.165 48.585 V 0.5
+endRouteGuideNet
+routeGuideNet RX_CLK
+wire 33.415 47.765 32.185 47.765 H 0.5
+wire 32.185 47.765 32.185 48.585 V 0.5
+endRouteGuideNet
+routeGuideNet TX_CLK__L1_N0
+wire 83.845 61.295 51.455 61.295 H 0.5
+wire 51.455 61.295 51.455 56.375 V 0.5
+endRouteGuideNet
+routeGuideNet scan_clk__L9_N0
+wire 46.945 53.505 10.045 53.505 H 0.5
+wire 10.045 53.505 10.045 89.995 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk
+wire 39.975 44.895 6.355 44.895 H 0.5
+wire 6.355 44.895 6.355 48.175 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L6_N0
+wire 65.395 56.375 65.395 50.635 V 0.5
+wire 56.785 50.635 65.395 50.635 H 0.5
+wire 65.395 50.635 80.155 50.635 H 0.5
+wire 80.155 50.635 80.155 49.815 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk
+wire 38.335 42.025 32.595 42.025 H 0.5
+wire 32.595 42.025 32.595 48.585 V 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk
+wire 52.685 56.375 52.275 56.375 H 0.5
+wire 52.275 56.375 52.275 55.555 V 0.5
+endRouteGuideNet
+routeGuideNet scan_clk__L10_N0
+wire 47.355 53.095 35.465 53.095 H 0.5
+wire 35.465 53.095 35.465 48.175 V 0.5
+wire 49.405 55.965 47.355 55.965 H 0.5
+wire 47.355 55.965 47.355 53.095 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L1_N0
+wire 45.305 42.025 42.435 42.025 H 0.5
+wire 42.435 42.025 42.435 44.075 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L7_N1
+wire 69.085 10.455 67.855 10.455 H 0.5
+wire 67.855 10.455 67.855 55.555 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L7_N0
+wire 56.375 49.815 31.365 49.815 H 0.5
+wire 31.365 49.815 31.365 47.765 V 0.5
+wire 80.565 56.375 56.375 56.375 H 0.5
+wire 56.375 56.375 56.375 49.815 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk__L1_N0
+wire 49.815 19.475 39.975 19.475 H 0.5
+wire 39.975 19.475 39.975 42.845 V 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk__L1_N0
+wire 61.295 99.835 54.325 99.835 H 0.5
+wire 54.325 99.835 54.325 55.555 V 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk
+wire 52.685 56.375 52.275 56.375 H 0.5
+wire 52.275 56.375 52.275 55.555 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk
+wire 38.335 42.025 32.595 42.025 H 0.5
+wire 32.595 42.025 32.595 48.585 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L2_N0
+wire 78.515 70.725 78.515 42.845 V 0.5
+wire 45.715 42.845 78.515 42.845 H 0.5
+wire 78.515 42.845 107.215 42.845 H 0.5
+wire 107.215 42.845 107.215 10.455 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L8_N0
+wire 89.995 50.635 71.545 50.635 H 0.5
+wire 71.545 50.635 71.545 9.635 V 0.5
+endRouteGuideNet
+routeGuideNet TX_CLK
+wire 82.205 62.115 79.745 62.115 H 0.5
+wire 79.745 62.115 79.745 55.555 V 0.5
+endRouteGuideNet
+routeGuideNet RX_CLK
+wire 33.415 47.765 32.185 47.765 H 0.5
+wire 32.185 47.765 32.185 48.585 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk__L2_N0
+wire 52.275 19.885 41.205 19.885 H 0.5
+wire 41.205 19.885 41.205 19.065 V 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk__L2_N0
+wire 63.755 100.245 34.235 100.245 H 0.5
+wire 34.235 100.245 34.235 96.555 V 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk__L1_N0
+wire 61.295 99.835 54.325 99.835 H 0.5
+wire 54.325 99.835 54.325 55.555 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk__L1_N0
+wire 49.815 19.475 39.975 19.475 H 0.5
+wire 39.975 19.475 39.975 42.845 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L3_N1
+wire 119.515 90.815 80.565 90.815 H 0.5
+wire 80.565 90.815 80.565 71.545 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L3_N0
+wire 107.625 10.865 106.805 10.865 H 0.5
+wire 106.805 10.865 106.805 13.325 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L9_N0
+wire 92.455 49.815 67.035 49.815 H 0.5
+wire 67.035 49.815 67.035 87.945 V 0.5
+endRouteGuideNet
+routeGuideNet TX_CLK__L1_N0
+wire 83.845 61.295 51.455 61.295 H 0.5
+wire 51.455 61.295 51.455 56.375 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk
+wire 38.335 42.025 32.595 42.025 H 0.5
+wire 32.595 42.025 32.595 48.585 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk__L3_N0
+wire 41.615 19.885 29.315 19.885 H 0.5
+wire 29.315 19.885 29.315 24.805 V 0.5
+wire 70.725 16.195 41.615 16.195 H 0.5
+wire 41.615 16.195 41.615 19.885 V 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk__L3_N0
+wire 33.825 95.735 18.655 95.735 H 0.5
+wire 18.655 95.735 18.655 119.515 V 0.5
+wire 46.535 70.725 33.825 70.725 H 0.5
+wire 33.825 70.725 33.825 95.735 V 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk__L2_N0
+wire 63.755 100.245 34.235 100.245 H 0.5
+wire 34.235 100.245 34.235 96.555 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk__L2_N0
+wire 52.275 19.885 41.205 19.885 H 0.5
+wire 41.205 19.885 41.205 19.065 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L4_N0
+wire 119.925 89.995 83.025 89.995 H 0.5
+wire 83.025 89.995 83.025 96.555 V 0.5
+wire 139.605 85.075 119.925 85.075 H 0.5
+wire 119.925 85.075 119.925 89.995 V 0.5
+endRouteGuideNet
+routeGuideNet ALU_CLK
+wire 118.285 10.455 115.825 10.455 H 0.5
+wire 115.825 10.455 115.825 13.735 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L10_N0
+wire 69.495 88.765 54.735 88.765 H 0.5
+wire 54.735 88.765 54.735 47.765 V 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk
+wire 52.685 56.375 52.275 56.375 H 0.5
+wire 52.275 56.375 52.275 55.555 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk__L1_N0
+wire 49.815 19.475 39.975 19.475 H 0.5
+wire 39.975 19.475 39.975 42.845 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk__L4_N1
+#Trunk_Term begin
+#Trunk scan_RX_clk__L4_I1 Y 70.315 15.375
+#Trunk I0/I1/I2/edge_cnt_reg\[4\] CK 85.895 13.325
+#Trunk I0/I1/I3/P_DATA_reg\[5\] CK 91.225 7.585
+#Trunk_Term end
+wire 91.225 7.585 85.895 7.585 H 0.5
+wire 91.225 7.585 98.605 7.585 H 0.5
+wire 85.895 13.325 85.895 7.585 V 0.5
+wire 79.745 7.585 70.315 7.585 H 0.5
+wire 79.745 7.585 85.895 7.585 H 0.5
+wire 70.315 15.375 70.315 7.585 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk__L4_N0
+#Trunk_Term begin
+#Trunk scan_RX_clk__L4_I0 Y 28.905 25.625
+#Trunk I0/I1/I0/C_S_reg\[3\] CK 13.325 21.935
+#Trunk I0/I1/I2/edge_cnt_reg\[0\] CK 35.465 10.455
+#Trunk_Term end
+wire 35.465 10.455 26.855 10.455 H 0.5
+wire 35.465 10.455 44.485 10.455 H 0.5
+wire 28.905 25.625 26.855 25.625 H 0.5
+wire 26.855 25.625 26.855 13.325 V 0.5
+wire 26.855 13.325 26.855 10.455 V 0.5
+wire 23.165 7.585 15.785 7.585 H 0.5
+wire 23.165 7.585 26.855 7.585 H 0.5
+wire 26.855 7.585 26.855 10.455 V 0.5
+wire 15.785 10.455 13.325 10.455 H 0.5
+wire 13.325 10.455 13.325 16.195 V 0.5
+wire 15.785 10.455 15.785 7.585 V 0.5
+wire 13.325 21.935 13.325 19.065 V 0.5
+wire 13.325 19.065 13.325 16.195 V 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk__L4_N1
+#Trunk_Term begin
+#Trunk scan_TX_clk__L4_I1 Y 46.945 71.545
+#Trunk I0/I0/I0/C_S_reg\[1\] CK 20.295 99.425
+#Trunk I10/PG_reg CK 17.425 70.725
+#Trunk I4/U3/sync_reg_reg\[2\]\[0\] CK 45.305 76.465
+#Trunk_Term end
+wire 30.135 70.725 38.745 70.725 H 0.5
+wire 30.135 70.725 30.135 73.595 V 0.5
+wire 30.135 70.725 28.905 70.725 H 0.5
+wire 45.305 71.545 46.945 71.545 H 0.5
+wire 45.305 71.545 45.305 76.465 V 0.5
+wire 45.305 71.545 45.305 70.725 V 0.5
+wire 29.315 76.465 29.315 82.205 V 0.5
+wire 29.315 76.465 30.135 76.465 H 0.5
+wire 30.135 76.465 30.135 73.595 V 0.5
+wire 25.625 70.725 17.425 70.725 H 0.5
+wire 25.625 70.725 28.905 70.725 H 0.5
+wire 20.295 99.425 25.215 99.425 H 0.5
+wire 25.215 99.425 25.215 96.555 V 0.5
+wire 25.215 96.555 26.855 96.555 H 0.5
+wire 26.855 96.555 26.855 90.815 V 0.5
+wire 26.855 90.815 28.085 90.815 H 0.5
+wire 28.085 90.815 28.085 85.075 V 0.5
+wire 28.085 85.075 29.315 85.075 H 0.5
+wire 29.315 85.075 29.315 82.205 V 0.5
+wire 38.745 70.725 45.305 70.725 H 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk__L4_N0
+#Trunk_Term begin
+#Trunk scan_TX_clk__L4_I0 Y 19.065 118.695
+#Trunk I0/I0/I0/C_S_reg\[2\] CK 10.455 105.165
+#Trunk I0/I0/I1/in_reg_reg\[4\] CK 26.855 136.735
+#Trunk I0/I0/I1/ser_data_reg CK 10.455 142.475
+#Trunk_Term end
+wire 20.295 118.695 26.035 118.695 H 0.5
+wire 26.035 118.695 26.035 116.645 V 0.5
+wire 20.295 118.695 20.295 122.385 V 0.5
+wire 20.295 118.695 19.065 118.695 H 0.5
+wire 25.215 128.125 25.215 130.995 V 0.5
+wire 25.215 128.125 20.295 128.125 H 0.5
+wire 28.905 102.295 24.805 102.295 H 0.5
+wire 28.905 102.295 28.905 108.035 V 0.5
+wire 10.455 105.165 21.935 105.165 H 0.5
+wire 10.455 130.995 10.455 142.475 V 0.5
+wire 10.455 130.995 18.245 130.995 H 0.5
+wire 18.245 130.995 18.245 128.125 V 0.5
+wire 18.245 128.125 20.295 128.125 H 0.5
+wire 20.295 122.385 20.295 128.125 V 0.5
+wire 21.935 105.165 24.805 105.165 H 0.5
+wire 24.805 105.165 24.805 102.295 V 0.5
+wire 25.215 130.995 26.855 130.995 H 0.5
+wire 26.855 130.995 26.855 136.735 V 0.5
+wire 26.035 110.905 28.905 110.905 H 0.5
+wire 28.905 110.905 28.905 108.035 V 0.5
+wire 26.035 110.905 26.035 116.645 V 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk__L3_N0
+wire 33.825 95.735 18.655 95.735 H 0.5
+wire 18.655 95.735 18.655 119.515 V 0.5
+wire 46.535 70.725 33.825 70.725 H 0.5
+wire 33.825 70.725 33.825 95.735 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk__L3_N0
+wire 41.615 19.885 29.315 19.885 H 0.5
+wire 29.315 19.885 29.315 24.805 V 0.5
+wire 70.725 16.195 41.615 16.195 H 0.5
+wire 41.615 16.195 41.615 19.885 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L5_N1
+wire 149.855 70.725 149.855 84.255 V 0.5
+wire 140.015 84.255 149.855 84.255 H 0.5
+wire 149.855 84.255 157.645 84.255 H 0.5
+wire 157.645 84.255 157.645 105.165 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L5_N0
+wire 82.615 73.595 82.615 95.735 V 0.5
+wire 74.005 113.775 82.615 113.775 H 0.5
+wire 82.615 113.775 82.615 95.735 V 0.5
+wire 82.615 95.735 83.435 95.735 H 0.5
+endRouteGuideNet
+routeGuideNet ALU_CLK__L1_N0
+wire 138.375 25.215 118.695 25.215 H 0.5
+wire 118.695 25.215 118.695 10.865 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L11_N0
+wire 57.195 48.585 47.355 48.585 H 0.5
+wire 47.355 48.585 47.355 50.635 V 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk__L1_N0
+wire 61.295 99.835 54.325 99.835 H 0.5
+wire 54.325 99.835 54.325 55.555 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk__L2_N0
+wire 52.275 19.885 41.205 19.885 H 0.5
+wire 41.205 19.885 41.205 19.065 V 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk__L4_N1
+#Trunk_Term begin
+#Trunk scan_TX_clk__L4_I1 Y 46.945 71.545
+#Trunk I0/I0/I0/C_S_reg\[1\] CK 20.295 99.425
+#Trunk I10/PG_reg CK 17.425 70.725
+#Trunk I4/U3/sync_reg_reg\[2\]\[0\] CK 45.305 76.465
+#Trunk_Term end
+wire 30.135 70.725 38.745 70.725 H 0.5
+wire 30.135 70.725 30.135 73.595 V 0.5
+wire 30.135 70.725 28.905 70.725 H 0.5
+wire 45.305 71.545 46.945 71.545 H 0.5
+wire 45.305 71.545 45.305 76.465 V 0.5
+wire 45.305 71.545 45.305 70.725 V 0.5
+wire 29.315 76.465 29.315 82.205 V 0.5
+wire 29.315 76.465 30.135 76.465 H 0.5
+wire 30.135 76.465 30.135 73.595 V 0.5
+wire 25.625 70.725 17.425 70.725 H 0.5
+wire 25.625 70.725 28.905 70.725 H 0.5
+wire 20.295 99.425 25.215 99.425 H 0.5
+wire 25.215 99.425 25.215 96.555 V 0.5
+wire 25.215 96.555 26.855 96.555 H 0.5
+wire 26.855 96.555 26.855 90.815 V 0.5
+wire 26.855 90.815 28.085 90.815 H 0.5
+wire 28.085 90.815 28.085 85.075 V 0.5
+wire 28.085 85.075 29.315 85.075 H 0.5
+wire 29.315 85.075 29.315 82.205 V 0.5
+wire 38.745 70.725 45.305 70.725 H 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk__L4_N0
+#Trunk_Term begin
+#Trunk scan_TX_clk__L4_I0 Y 19.065 118.695
+#Trunk I0/I0/I0/C_S_reg\[2\] CK 10.455 105.165
+#Trunk I0/I0/I1/in_reg_reg\[4\] CK 26.855 136.735
+#Trunk I0/I0/I1/ser_data_reg CK 10.455 142.475
+#Trunk_Term end
+wire 20.295 118.695 26.035 118.695 H 0.5
+wire 26.035 118.695 26.035 116.645 V 0.5
+wire 20.295 118.695 20.295 122.385 V 0.5
+wire 20.295 118.695 19.065 118.695 H 0.5
+wire 25.215 128.125 25.215 130.995 V 0.5
+wire 25.215 128.125 20.295 128.125 H 0.5
+wire 28.905 102.295 24.805 102.295 H 0.5
+wire 28.905 102.295 28.905 108.035 V 0.5
+wire 10.455 105.165 21.935 105.165 H 0.5
+wire 10.455 130.995 10.455 142.475 V 0.5
+wire 10.455 130.995 18.245 130.995 H 0.5
+wire 18.245 130.995 18.245 128.125 V 0.5
+wire 18.245 128.125 20.295 128.125 H 0.5
+wire 20.295 122.385 20.295 128.125 V 0.5
+wire 21.935 105.165 24.805 105.165 H 0.5
+wire 24.805 105.165 24.805 102.295 V 0.5
+wire 25.215 130.995 26.855 130.995 H 0.5
+wire 26.855 130.995 26.855 136.735 V 0.5
+wire 26.035 110.905 28.905 110.905 H 0.5
+wire 28.905 110.905 28.905 108.035 V 0.5
+wire 26.035 110.905 26.035 116.645 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk__L4_N1
+#Trunk_Term begin
+#Trunk scan_RX_clk__L4_I1 Y 70.315 15.375
+#Trunk I0/I1/I2/edge_cnt_reg\[4\] CK 85.895 13.325
+#Trunk I0/I1/I3/P_DATA_reg\[5\] CK 91.225 7.585
+#Trunk_Term end
+wire 91.225 7.585 85.895 7.585 H 0.5
+wire 91.225 7.585 98.605 7.585 H 0.5
+wire 85.895 13.325 85.895 7.585 V 0.5
+wire 79.745 7.585 70.315 7.585 H 0.5
+wire 79.745 7.585 85.895 7.585 H 0.5
+wire 70.315 15.375 70.315 7.585 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk__L4_N0
+#Trunk_Term begin
+#Trunk scan_RX_clk__L4_I0 Y 28.905 25.625
+#Trunk I0/I1/I0/C_S_reg\[3\] CK 13.325 21.935
+#Trunk I0/I1/I2/edge_cnt_reg\[0\] CK 35.465 10.455
+#Trunk_Term end
+wire 35.465 10.455 26.855 10.455 H 0.5
+wire 35.465 10.455 44.485 10.455 H 0.5
+wire 28.905 25.625 26.855 25.625 H 0.5
+wire 26.855 25.625 26.855 13.325 V 0.5
+wire 26.855 13.325 26.855 10.455 V 0.5
+wire 23.165 7.585 15.785 7.585 H 0.5
+wire 23.165 7.585 26.855 7.585 H 0.5
+wire 26.855 7.585 26.855 10.455 V 0.5
+wire 15.785 10.455 13.325 10.455 H 0.5
+wire 13.325 10.455 13.325 16.195 V 0.5
+wire 15.785 10.455 15.785 7.585 V 0.5
+wire 13.325 21.935 13.325 19.065 V 0.5
+wire 13.325 19.065 13.325 16.195 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L6_N3
+wire 155.595 119.515 155.595 110.905 V 0.5
+wire 139.195 110.905 155.595 110.905 H 0.5
+wire 155.595 110.905 158.055 110.905 H 0.5
+wire 158.055 110.905 158.055 105.985 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L6_N2
+wire 150.265 71.545 150.265 70.725 V 0.5
+wire 135.095 50.635 150.265 50.635 H 0.5
+wire 150.265 50.635 150.265 70.725 V 0.5
+wire 150.265 70.725 164.615 70.725 H 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L6_N1
+wire 74.415 112.955 74.415 125.255 V 0.5
+wire 59.245 125.255 74.415 125.255 H 0.5
+wire 74.415 125.255 81.385 125.255 H 0.5
+wire 81.385 125.255 81.385 128.125 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L6_N0
+wire 83.025 72.775 83.025 64.985 V 0.5
+wire 65.805 64.985 83.025 64.985 H 0.5
+wire 83.025 64.985 107.215 64.985 H 0.5
+endRouteGuideNet
+routeGuideNet ALU_CLK__L2_N0
+wire 149.035 30.545 140.835 30.545 H 0.5
+wire 140.835 30.545 140.835 25.625 V 0.5
+endRouteGuideNet
+routeGuideNet scan_UART_clk__L12_N0
+#Trunk_Term begin
+#Trunk scan_UART_clk__L12_I0 Y 46.945 49.815
+#Trunk I7/flag_reg CK 20.705 53.505
+#Trunk I8/counter_reg\[4\] CK 79.335 59.245
+#Trunk_Term end
+wire 79.335 53.505 79.335 59.245 V 0.5
+wire 68.265 59.245 68.265 53.505 V 0.5
+wire 68.265 59.245 70.315 59.245 H 0.5
+wire 46.945 53.505 23.165 53.505 H 0.5
+wire 46.945 53.505 46.945 49.815 V 0.5
+wire 46.945 53.505 68.265 53.505 H 0.5
+wire 20.705 53.505 23.165 53.505 H 0.5
+wire 79.335 59.245 70.315 59.245 H 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk__L2_N0
+wire 63.755 100.245 34.235 100.245 H 0.5
+wire 34.235 100.245 34.235 96.555 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk__L3_N0
+wire 41.615 19.885 29.315 19.885 H 0.5
+wire 29.315 19.885 29.315 24.805 V 0.5
+wire 70.725 16.195 41.615 16.195 H 0.5
+wire 41.615 16.195 41.615 19.885 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L7_N7
+wire 156.005 118.695 156.005 128.125 V 0.5
+wire 154.775 128.125 156.005 128.125 H 0.5
+wire 156.005 128.125 183.885 128.125 H 0.5
+wire 183.885 128.125 183.885 136.735 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L7_N6
+wire 139.605 111.725 130.995 111.725 H 0.5
+wire 130.995 111.725 130.995 136.735 V 0.5
+wire 140.835 105.165 139.605 105.165 H 0.5
+wire 139.605 105.165 139.605 111.725 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L7_N5
+wire 165.025 71.545 165.025 82.205 V 0.5
+wire 151.905 82.205 165.025 82.205 H 0.5
+wire 165.025 82.205 186.345 82.205 H 0.5
+wire 186.345 82.205 186.345 99.425 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L7_N4
+wire 135.505 49.815 130.585 49.815 H 0.5
+wire 130.585 49.815 130.585 64.985 V 0.5
+wire 137.555 27.675 135.505 27.675 H 0.5
+wire 135.505 27.675 135.505 49.815 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L7_N3
+wire 82.615 116.645 82.615 128.945 V 0.5
+wire 81.795 128.945 82.615 128.945 H 0.5
+wire 82.615 128.945 95.325 128.945 H 0.5
+wire 95.325 128.945 95.325 133.865 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L7_N2
+wire 59.655 124.435 41.205 124.435 H 0.5
+wire 41.205 124.435 41.205 102.295 V 0.5
+wire 69.495 151.085 59.655 151.085 H 0.5
+wire 59.655 151.085 59.655 124.435 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L7_N1
+wire 107.625 65.805 98.195 65.805 H 0.5
+wire 98.195 65.805 98.195 36.285 V 0.5
+wire 109.675 90.815 107.625 90.815 H 0.5
+wire 107.625 90.815 107.625 65.805 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L7_N0
+wire 66.215 65.805 41.205 65.805 H 0.5
+wire 41.205 65.805 41.205 56.375 V 0.5
+wire 78.925 85.075 66.215 85.075 H 0.5
+wire 66.215 85.075 66.215 65.805 V 0.5
+endRouteGuideNet
+routeGuideNet ALU_CLK__L3_N0
+#Trunk_Term begin
+#Trunk ALU_CLK__L3_I0 Y 148.625 31.365
+#Trunk I3/ALU_OUT_reg\[5\] CK 157.645 42.025
+#Trunk I3/ALU_OUT_reg\[13\] CK 141.655 13.325
+#Trunk_Term end
+wire 156.825 33.415 158.055 33.415 H 0.5
+wire 158.055 33.415 158.055 36.285 V 0.5
+wire 156.825 33.415 156.825 27.675 V 0.5
+wire 158.055 39.155 157.645 39.155 H 0.5
+wire 157.645 39.155 157.645 42.025 V 0.5
+wire 158.055 39.155 158.055 36.285 V 0.5
+wire 128.125 13.325 141.655 13.325 H 0.5
+wire 143.705 13.325 141.655 13.325 H 0.5
+wire 143.705 13.325 145.755 13.325 H 0.5
+wire 145.755 13.325 145.755 16.195 V 0.5
+wire 148.625 24.805 148.625 31.365 V 0.5
+wire 148.625 24.805 148.625 21.935 V 0.5
+wire 148.625 24.805 154.775 24.805 H 0.5
+wire 145.755 16.195 148.625 16.195 H 0.5
+wire 148.625 16.195 148.625 21.935 V 0.5
+wire 154.775 24.805 156.825 24.805 H 0.5
+wire 156.825 24.805 156.825 27.675 V 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk__L3_N0
+wire 33.825 95.735 18.655 95.735 H 0.5
+wire 18.655 95.735 18.655 119.515 V 0.5
+wire 46.535 70.725 33.825 70.725 H 0.5
+wire 33.825 70.725 33.825 95.735 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk__L4_N1
+#Trunk_Term begin
+#Trunk scan_RX_clk__L4_I1 Y 70.315 15.375
+#Trunk I0/I1/I2/edge_cnt_reg\[4\] CK 85.895 13.325
+#Trunk I0/I1/I3/P_DATA_reg\[5\] CK 91.225 7.585
+#Trunk_Term end
+wire 91.225 7.585 85.895 7.585 H 0.5
+wire 91.225 7.585 98.605 7.585 H 0.5
+wire 85.895 13.325 85.895 7.585 V 0.5
+wire 79.745 7.585 70.315 7.585 H 0.5
+wire 79.745 7.585 85.895 7.585 H 0.5
+wire 70.315 15.375 70.315 7.585 V 0.5
+endRouteGuideNet
+routeGuideNet scan_RX_clk__L4_N0
+#Trunk_Term begin
+#Trunk scan_RX_clk__L4_I0 Y 28.905 25.625
+#Trunk I0/I1/I0/C_S_reg\[3\] CK 13.325 21.935
+#Trunk I0/I1/I2/edge_cnt_reg\[0\] CK 35.465 10.455
+#Trunk_Term end
+wire 35.465 10.455 26.855 10.455 H 0.5
+wire 35.465 10.455 44.485 10.455 H 0.5
+wire 28.905 25.625 26.855 25.625 H 0.5
+wire 26.855 25.625 26.855 13.325 V 0.5
+wire 26.855 13.325 26.855 10.455 V 0.5
+wire 23.165 7.585 15.785 7.585 H 0.5
+wire 23.165 7.585 26.855 7.585 H 0.5
+wire 26.855 7.585 26.855 10.455 V 0.5
+wire 15.785 10.455 13.325 10.455 H 0.5
+wire 13.325 10.455 13.325 16.195 V 0.5
+wire 15.785 10.455 15.785 7.585 V 0.5
+wire 13.325 21.935 13.325 19.065 V 0.5
+wire 13.325 19.065 13.325 16.195 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N15
+#Trunk_Term begin
+#Trunk I2/Reg_File_reg\[9\]\[0\] CK 147.395 136.735
+#Trunk I2/Reg_File_reg\[9\]\[7\] CK 154.775 142.475
+#Trunk I2/Reg_File_reg\[12\]\[1\] CK 154.365 116.645
+#Trunk_Term end
+wire 154.365 125.255 154.365 122.385 V 0.5
+wire 154.365 125.255 154.365 128.945 V 0.5
+wire 160.925 116.645 154.365 116.645 H 0.5
+wire 154.775 136.735 154.775 142.475 V 0.5
+wire 154.775 136.735 147.395 136.735 H 0.5
+wire 154.775 136.735 155.185 136.735 H 0.5
+wire 154.365 116.645 154.365 122.385 V 0.5
+wire 154.365 128.945 155.185 128.945 H 0.5
+wire 155.185 128.945 155.185 130.995 V 0.5
+wire 155.185 130.995 155.185 133.865 V 0.5
+wire 155.185 133.865 155.185 136.735 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N14
+#Trunk_Term begin
+#Trunk I2/Reg_File_reg\[9\]\[6\] CK 168.305 139.605
+#Trunk scan_ref_clk__L8_I14 Y 183.475 135.915
+#Trunk I2/Reg_File_reg\[8\]\[4\] CK 177.735 139.605
+#Trunk_Term end
+wire 168.305 133.865 172.815 133.865 H 0.5
+wire 172.815 133.865 172.815 130.995 V 0.5
+wire 168.305 133.865 168.305 139.605 V 0.5
+wire 177.735 142.475 177.735 139.605 V 0.5
+wire 178.965 130.995 178.965 135.915 V 0.5
+wire 178.965 130.995 172.815 130.995 H 0.5
+wire 177.735 139.605 178.965 139.605 H 0.5
+wire 178.965 139.605 178.965 136.735 V 0.5
+wire 178.965 136.735 178.965 135.915 V 0.5
+wire 183.475 135.915 178.965 135.915 H 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N13
+#Trunk_Term begin
+#Trunk I2/Reg_File_reg\[6\]\[7\] CK 113.775 130.995
+#Trunk scan_ref_clk__L8_I13 Y 130.585 135.915
+#Trunk_Term end
+wire 115.825 136.735 120.335 136.735 H 0.5
+wire 115.825 136.735 113.775 136.735 H 0.5
+wire 113.775 136.735 113.775 133.865 V 0.5
+wire 127.305 136.735 129.355 136.735 H 0.5
+wire 129.355 136.735 129.355 135.915 V 0.5
+wire 127.305 136.735 120.335 136.735 H 0.5
+wire 113.775 130.995 113.775 133.865 V 0.5
+wire 130.585 135.915 137.555 135.915 H 0.5
+wire 130.585 135.915 129.355 135.915 H 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N12
+#Trunk_Term begin
+#Trunk scan_ref_clk__L8_I12 Y 140.425 105.985
+#Trunk I2/Reg_File_reg\[4\]\[1\] CK 119.925 102.295
+#Trunk I2/Reg_File_reg\[15\]\[1\] CK 156.825 108.035
+#Trunk_Term end
+wire 130.175 119.515 126.895 119.515 H 0.5
+wire 130.175 119.515 142.885 119.515 H 0.5
+wire 149.445 108.035 156.825 108.035 H 0.5
+wire 149.445 108.035 149.445 113.775 V 0.5
+wire 149.445 108.035 145.345 108.035 H 0.5
+wire 119.925 113.775 119.925 102.295 V 0.5
+wire 119.925 113.775 126.895 113.775 H 0.5
+wire 126.895 113.775 126.895 116.645 V 0.5
+wire 126.895 119.515 126.895 116.645 V 0.5
+wire 140.425 105.985 145.345 105.985 H 0.5
+wire 142.885 119.515 149.445 119.515 H 0.5
+wire 149.445 119.515 149.445 113.775 V 0.5
+wire 145.345 108.035 145.345 105.985 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N11
+#Trunk_Term begin
+#Trunk scan_ref_clk__L8_I11 Y 151.495 83.025
+#Trunk I2/Reg_File_reg\[0\]\[5\] CK 168.715 79.335
+#Trunk_Term end
+wire 168.715 76.465 168.715 79.335 V 0.5
+wire 168.715 76.465 167.075 76.465 H 0.5
+wire 151.495 76.465 158.465 76.465 H 0.5
+wire 151.495 76.465 151.495 79.335 V 0.5
+wire 151.495 79.335 151.495 83.025 V 0.5
+wire 158.465 76.465 167.075 76.465 H 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N10
+#Trunk_Term begin
+#Trunk I2/Reg_File_reg\[15\]\[3\] CK 183.885 113.775
+#Trunk I2/Reg_File_reg\[12\]\[6\] CK 169.535 102.295
+#Trunk_Term end
+wire 170.355 99.425 170.355 93.685 V 0.5
+wire 170.355 99.425 169.535 99.425 H 0.5
+wire 169.535 99.425 169.535 102.295 V 0.5
+wire 185.935 102.295 183.885 102.295 H 0.5
+wire 185.935 102.295 185.935 100.245 V 0.5
+wire 179.375 90.815 183.065 90.815 H 0.5
+wire 179.375 90.815 175.275 90.815 H 0.5
+wire 183.885 108.035 183.885 113.775 V 0.5
+wire 183.885 108.035 183.885 105.165 V 0.5
+wire 186.755 96.555 185.935 96.555 H 0.5
+wire 185.935 96.555 185.935 100.245 V 0.5
+wire 186.755 96.555 186.755 90.815 V 0.5
+wire 169.535 102.295 169.535 108.035 V 0.5
+wire 170.355 93.685 175.275 93.685 H 0.5
+wire 175.275 93.685 175.275 90.815 V 0.5
+wire 183.885 102.295 183.885 105.165 V 0.5
+wire 186.755 90.815 183.065 90.815 H 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N9
+#Trunk_Term begin
+#Trunk I1/ALU_OUT_REG_reg\[5\] CK 142.065 36.285
+#Trunk I1/ALU_OUT_REG_reg\[10\] CK 127.305 24.805
+#Trunk_Term end
+wire 140.835 33.415 142.065 33.415 H 0.5
+wire 142.065 33.415 142.065 36.285 V 0.5
+wire 140.835 33.415 137.965 33.415 H 0.5
+wire 137.145 21.935 137.145 26.855 V 0.5
+wire 137.145 21.935 133.865 21.935 H 0.5
+wire 127.305 24.805 127.305 21.935 V 0.5
+wire 133.865 21.935 127.305 21.935 H 0.5
+wire 137.145 26.855 137.965 26.855 H 0.5
+wire 137.965 26.855 137.965 33.415 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N8
+#Trunk_Term begin
+#Trunk scan_ref_clk__L8_I8 Y 130.175 65.805
+#Trunk I2/RdData_reg\[5\] CK 140.835 67.855
+#Trunk I2/RdData_reg\[0\] CK 124.435 70.725
+#Trunk_Term end
+wire 140.835 76.465 140.835 67.855 V 0.5
+wire 140.835 76.465 135.505 76.465 H 0.5
+wire 130.175 70.725 132.635 70.725 H 0.5
+wire 132.635 70.725 132.635 73.595 V 0.5
+wire 130.175 70.725 124.435 70.725 H 0.5
+wire 130.175 70.725 130.175 65.805 V 0.5
+wire 132.635 73.595 135.505 73.595 H 0.5
+wire 135.505 73.595 135.505 76.465 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N7
+#Trunk_Term begin
+#Trunk scan_ref_clk__L8_I7 Y 82.205 117.465
+#Trunk I4/U4/MEM_reg\[3\]\[6\] CK 68.675 119.515
+#Trunk_Term end
+wire 68.675 122.385 68.675 119.515 V 0.5
+wire 69.085 110.905 71.135 110.905 H 0.5
+wire 71.135 110.905 71.135 105.165 V 0.5
+wire 69.085 110.905 69.085 113.775 V 0.5
+wire 87.535 119.515 84.255 119.515 H 0.5
+wire 87.535 119.515 87.535 113.775 V 0.5
+wire 87.535 108.035 87.535 113.775 V 0.5
+wire 87.535 108.035 80.975 108.035 H 0.5
+wire 68.675 119.515 69.085 119.515 H 0.5
+wire 69.085 119.515 69.085 113.775 V 0.5
+wire 71.135 105.165 72.365 105.165 H 0.5
+wire 72.365 105.165 72.365 102.295 V 0.5
+wire 72.365 102.295 80.975 102.295 H 0.5
+wire 80.975 102.295 80.975 108.035 V 0.5
+wire 82.205 117.465 84.255 117.465 H 0.5
+wire 84.255 117.465 84.255 119.515 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N6
+#Trunk_Term begin
+#Trunk I2/Reg_File_reg\[5\]\[6\] CK 104.345 148.215
+#Trunk I4/U4/MEM_reg\[5\]\[5\] CK 89.585 142.475
+#Trunk I2/Reg_File_reg\[5\]\[3\] CK 98.195 125.255
+#Trunk_Term end
+wire 99.015 119.515 98.195 119.515 H 0.5
+wire 98.195 119.515 98.195 125.255 V 0.5
+wire 98.195 148.215 104.345 148.215 H 0.5
+wire 98.195 148.215 98.195 142.475 V 0.5
+wire 94.505 142.475 98.195 142.475 H 0.5
+wire 94.505 142.475 89.585 142.475 H 0.5
+wire 94.505 142.475 94.505 136.735 V 0.5
+wire 98.195 130.995 94.915 130.995 H 0.5
+wire 94.915 130.995 94.915 133.865 V 0.5
+wire 98.195 130.995 98.195 125.255 V 0.5
+wire 94.505 136.735 94.915 136.735 H 0.5
+wire 94.915 136.735 94.915 134.685 V 0.5
+wire 94.915 134.685 94.915 133.865 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N5
+#Trunk_Term begin
+#Trunk I4/U4/MEM_reg\[2\]\[7\] CK 52.685 108.035
+#Trunk I4/U4/MEM_reg\[4\]\[0\] CK 44.485 116.645
+#Trunk I4/U4/MEM_reg\[3\]\[1\] CK 44.895 87.945
+#Trunk_Term end
+wire 40.795 105.165 44.485 105.165 H 0.5
+wire 44.485 105.165 44.485 108.035 V 0.5
+wire 40.795 105.165 40.795 101.475 V 0.5
+wire 40.795 99.425 39.565 99.425 H 0.5
+wire 39.565 99.425 39.565 93.685 V 0.5
+wire 40.795 99.425 40.795 101.475 V 0.5
+wire 39.565 87.945 44.895 87.945 H 0.5
+wire 39.565 87.945 39.565 90.815 V 0.5
+wire 53.095 87.945 44.895 87.945 H 0.5
+wire 39.565 90.815 39.565 93.685 V 0.5
+wire 44.485 110.905 44.485 116.645 V 0.5
+wire 44.485 110.905 44.485 108.035 V 0.5
+wire 52.685 108.035 44.485 108.035 H 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N4
+#Trunk_Term begin
+#Trunk scan_ref_clk__L8_I4 Y 69.085 151.905
+#Trunk I4/U4/MEM_reg\[5\]\[0\] CK 50.225 136.735
+#Trunk_Term end
+wire 56.375 148.215 58.835 148.215 H 0.5
+wire 58.835 148.215 58.835 151.085 V 0.5
+wire 56.375 148.215 56.375 142.475 V 0.5
+wire 58.425 136.735 58.425 139.605 V 0.5
+wire 58.425 136.735 55.555 136.735 H 0.5
+wire 42.845 136.735 50.225 136.735 H 0.5
+wire 50.225 136.735 55.555 136.735 H 0.5
+wire 56.375 142.475 58.425 142.475 H 0.5
+wire 58.425 142.475 58.425 139.605 V 0.5
+wire 58.835 151.085 69.085 151.085 H 0.5
+wire 69.085 151.905 69.085 151.085 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N3
+#Trunk_Term begin
+#Trunk I9/in_reg_reg\[1\] CK 88.355 39.155
+#Trunk I9/sync_bus_reg\[4\] CK 110.085 27.675
+#Trunk I9/sync_bus_reg\[6\] CK 97.785 42.025
+#Trunk_Term end
+wire 97.785 39.155 97.785 42.025 V 0.5
+wire 97.785 39.155 97.785 37.105 V 0.5
+wire 97.785 39.155 88.355 39.155 H 0.5
+wire 102.295 53.505 97.785 53.505 H 0.5
+wire 97.785 53.505 97.785 42.025 V 0.5
+wire 97.785 37.105 99.835 37.105 H 0.5
+wire 99.835 37.105 99.835 33.415 V 0.5
+wire 99.835 33.415 110.085 33.415 H 0.5
+wire 110.085 33.415 110.085 27.675 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N2
+#Trunk_Term begin
+#Trunk I2/Reg_File_reg\[4\]\[3\] CK 106.395 110.905
+#Trunk I2/Reg_File_reg\[3\]\[1\] CK 112.135 82.205
+#Trunk_Term end
+wire 110.495 102.295 111.725 102.295 H 0.5
+wire 111.725 102.295 111.725 96.555 V 0.5
+wire 110.495 102.295 110.495 105.165 V 0.5
+wire 109.265 87.945 111.315 87.945 H 0.5
+wire 111.315 87.945 111.315 85.075 V 0.5
+wire 109.265 87.945 109.265 89.995 V 0.5
+wire 109.265 93.685 109.265 89.995 V 0.5
+wire 109.265 93.685 111.725 93.685 H 0.5
+wire 106.395 110.905 110.495 110.905 H 0.5
+wire 110.495 110.905 110.495 105.165 V 0.5
+wire 111.315 85.075 112.135 85.075 H 0.5
+wire 112.135 85.075 112.135 82.205 V 0.5
+wire 111.725 96.555 111.725 93.685 V 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N1
+#Trunk_Term begin
+#Trunk scan_ref_clk__L8_I1 Y 40.795 55.555
+#Trunk I4/U2/sync_reg_reg\[1\]\[0\] CK 21.935 56.375
+#Trunk_Term end
+wire 21.935 67.855 21.935 56.375 V 0.5
+wire 34.645 59.245 33.415 59.245 H 0.5
+wire 33.415 59.245 33.415 56.375 V 0.5
+wire 34.645 59.245 40.795 59.245 H 0.5
+wire 28.085 56.375 21.935 56.375 H 0.5
+wire 28.085 56.375 33.415 56.375 H 0.5
+wire 40.795 55.555 40.795 59.245 V 0.5
+wire 40.795 59.245 51.865 59.245 H 0.5
+endRouteGuideNet
+routeGuideNet scan_ref_clk__L8_N0
+#Trunk_Term begin
+#Trunk scan_ref_clk__L8_I0 Y 78.515 84.255
+#Trunk I4/U0/wptr_gray_reg\[3\] CK 55.965 73.595
+#Trunk I4/U0/wptr_reg\[2\] CK 69.085 70.725
+#Trunk I4/U4/MEM_reg\[3\]\[3\] CK 77.695 87.945
+#Trunk_Term end
+wire 77.695 84.255 78.515 84.255 H 0.5
+wire 77.695 84.255 77.695 87.945 V 0.5
+wire 77.695 84.255 68.675 84.255 H 0.5
+wire 78.925 90.815 77.695 90.815 H 0.5
+wire 77.695 90.815 77.695 87.945 V 0.5
+wire 97.785 70.725 69.085 70.725 H 0.5
+wire 67.035 73.595 69.085 73.595 H 0.5
+wire 69.085 73.595 69.085 70.725 V 0.5
+wire 67.035 73.595 55.965 73.595 H 0.5
+wire 67.035 73.595 67.035 79.335 V 0.5
+wire 67.035 79.335 68.675 79.335 H 0.5
+wire 68.675 79.335 68.675 82.205 V 0.5
+wire 68.675 82.205 68.675 84.255 V 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk__L4_N1
+#Trunk_Term begin
+#Trunk scan_TX_clk__L4_I1 Y 46.945 71.545
+#Trunk I0/I0/I0/C_S_reg\[1\] CK 20.295 99.425
+#Trunk I10/PG_reg CK 17.425 70.725
+#Trunk I4/U3/sync_reg_reg\[2\]\[0\] CK 45.305 76.465
+#Trunk_Term end
+wire 30.135 70.725 38.745 70.725 H 0.5
+wire 30.135 70.725 30.135 73.595 V 0.5
+wire 30.135 70.725 28.905 70.725 H 0.5
+wire 45.305 71.545 46.945 71.545 H 0.5
+wire 45.305 71.545 45.305 76.465 V 0.5
+wire 45.305 71.545 45.305 70.725 V 0.5
+wire 29.315 76.465 29.315 82.205 V 0.5
+wire 29.315 76.465 30.135 76.465 H 0.5
+wire 30.135 76.465 30.135 73.595 V 0.5
+wire 25.625 70.725 17.425 70.725 H 0.5
+wire 25.625 70.725 28.905 70.725 H 0.5
+wire 20.295 99.425 25.215 99.425 H 0.5
+wire 25.215 99.425 25.215 96.555 V 0.5
+wire 25.215 96.555 26.855 96.555 H 0.5
+wire 26.855 96.555 26.855 90.815 V 0.5
+wire 26.855 90.815 28.085 90.815 H 0.5
+wire 28.085 90.815 28.085 85.075 V 0.5
+wire 28.085 85.075 29.315 85.075 H 0.5
+wire 29.315 85.075 29.315 82.205 V 0.5
+wire 38.745 70.725 45.305 70.725 H 0.5
+endRouteGuideNet
+routeGuideNet scan_TX_clk__L4_N0
+#Trunk_Term begin
+#Trunk scan_TX_clk__L4_I0 Y 19.065 118.695
+#Trunk I0/I0/I0/C_S_reg\[2\] CK 10.455 105.165
+#Trunk I0/I0/I1/in_reg_reg\[4\] CK 26.855 136.735
+#Trunk I0/I0/I1/ser_data_reg CK 10.455 142.475
+#Trunk_Term end
+wire 20.295 118.695 26.035 118.695 H 0.5
+wire 26.035 118.695 26.035 116.645 V 0.5
+wire 20.295 118.695 20.295 122.385 V 0.5
+wire 20.295 118.695 19.065 118.695 H 0.5
+wire 25.215 128.125 25.215 130.995 V 0.5
+wire 25.215 128.125 20.295 128.125 H 0.5
+wire 28.905 102.295 24.805 102.295 H 0.5
+wire 28.905 102.295 28.905 108.035 V 0.5
+wire 10.455 105.165 21.935 105.165 H 0.5
+wire 10.455 130.995 10.455 142.475 V 0.5
+wire 10.455 130.995 18.245 130.995 H 0.5
+wire 18.245 130.995 18.245 128.125 V 0.5
+wire 18.245 128.125 20.295 128.125 H 0.5
+wire 20.295 122.385 20.295 128.125 V 0.5
+wire 21.935 105.165 24.805 105.165 H 0.5
+wire 24.805 105.165 24.805 102.295 V 0.5
+wire 25.215 130.995 26.855 130.995 H 0.5
+wire 26.855 130.995 26.855 136.735 V 0.5
+wire 26.035 110.905 28.905 110.905 H 0.5
+wire 28.905 110.905 28.905 108.035 V 0.5
+wire 26.035 110.905 26.035 116.645 V 0.5
+endRouteGuideNet

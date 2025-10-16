@@ -1,0 +1,86 @@
+Loading db file '/home/IC/tsmc_fb_cl013g_sc/aci/sc-m/synopsys/scmetro_tsmc_cl013g_rvt_ss_1p08v_125c.db'
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -hier
+        -analysis_effort low
+Design : SYS_TOP
+Version: K-2015.06
+Date   : Tue Sep 30 22:40:56 2025
+****************************************
+
+
+Library(s) Used:
+
+    scmetro_tsmc_cl013g_rvt_ss_1p08v_125c (File: /home/IC/tsmc_fb_cl013g_sc/aci/sc-m/synopsys/scmetro_tsmc_cl013g_rvt_ss_1p08v_125c.db)
+
+
+Operating Conditions: scmetro_tsmc_cl013g_rvt_ss_1p08v_125c   Library: scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+Wire Load Model Mode: top
+
+
+Global Operating Voltage = 1.08 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000pf
+    Time Units = 1ns
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+--------------------------------------------------------------------------------
+                                       Switch   Int      Leak     Total
+Hierarchy                              Power    Power    Power    Power    %
+--------------------------------------------------------------------------------
+SYS_TOP                                6.57e-03    0.207 1.37e+07    0.227 100.0
+  I12 (RST_SYNC_NUM_STAGES2_1)         6.44e-06 2.36e-04 2.40e+04 2.67e-04   0.1
+  I11 (RST_SYNC_NUM_STAGES2_0)         1.30e-05 2.25e-03 2.53e+04 2.29e-03   1.0
+  I10 (PULSE_GEN)                         0.000 9.97e-06 2.32e+04 3.32e-05   0.0
+  I9 (DATA_SYNC_NUM_STAGES2_BUS_WIDTH8)
+                                          0.000 8.68e-03 1.72e+05 8.85e-03   3.9
+  I8 (ClkDiv_RATIO_DIV8)               5.61e-05 7.76e-04 6.34e+05 1.47e-03   0.6
+    add_13 (ClkDiv_RATIO_DIV8_DW01_inc_1)
+                                          0.000    0.000 7.35e+04 7.35e-05   0.0
+    add_39 (ClkDiv_RATIO_DIV8_DW01_inc_0)
+                                       4.85e-06 1.82e-05 9.71e+04 1.20e-04   0.1
+  I7 (ClkDiv_RATIO_DIV3)               1.87e-04 4.61e-04 2.08e+05 8.56e-04   0.4
+  I6 (MUX_Prescale)                       0.000    0.000 3.68e+04 3.68e-05   0.0
+  I5 (CLK_GATE)                        1.51e-03 4.65e-03 3.71e+04 6.20e-03   2.7
+  I4 (ASYNC_FIFO_DATA_WIDTH8)          1.15e-03 5.82e-02 2.15e+06 6.15e-02  27.1
+    U4 (FIFO_MEM_CNTRL_DATA_WIDTH8)    9.11e-04 4.65e-02 1.53e+06 4.89e-02  21.5
+    U3 (DF_SYNC_NUM_STAGES2_BUS_WIDTH4_1)
+                                          0.000 3.99e-05 7.48e+04 1.15e-04   0.1
+    U2 (DF_SYNC_NUM_STAGES2_BUS_WIDTH4_0)
+                                          0.000 5.79e-03 8.23e+04 5.87e-03   2.6
+    U1 (FIFO_RD)                          0.000 3.95e-05 2.29e+05 2.68e-04   0.1
+    U0 (FIFO_WR)                          0.000 5.86e-03 2.29e+05 6.08e-03   2.7
+  I3 (ALU_DATAWIDTH8_FUN_WIDTH4)          0.000 1.24e-02 4.24e+06 1.66e-02   7.3
+    mult_26 (ALU_DATAWIDTH8_FUN_WIDTH4_DW02_mult_0)
+                                          0.000    0.000 1.65e+06 1.65e-03   0.7
+    add_22 (ALU_DATAWIDTH8_FUN_WIDTH4_DW01_add_0)
+                                          0.000    0.000 2.05e+05 2.05e-04   0.1
+    sub_24 (ALU_DATAWIDTH8_FUN_WIDTH4_DW01_sub_0)
+                                          0.000    0.000 2.48e+05 2.48e-04   0.1
+    div_28 (ALU_DATAWIDTH8_FUN_WIDTH4_DW_div_uns_0)
+                                          0.000    0.000 1.24e+06 1.24e-03   0.5
+  I2 (RegFile_DATAWIDTH8_DEPTH16)      1.93e-03 9.96e-02 3.16e+06    0.105  46.1
+  I1 (SYS_CTRL_DATAWIDTH8_FUN_WIDTH4_DEPTH16)
+                                          0.000 1.74e-02 6.39e+05 1.80e-02   7.9
+  I0 (UART)                            6.68e-04 2.12e-03 2.31e+06 5.10e-03   2.2
+    I1 (UART_RX)                       4.62e-04 1.96e-03 1.53e+06 3.95e-03   1.7
+      I6 (stop_chk)                       0.000    0.000 7.35e+03 7.35e-06   0.0
+      I5 (strt_chk)                       0.000    0.000 2.78e+03 2.78e-06   0.0
+      I4 (Parity_chk)                     0.000    0.000 1.09e+05 1.09e-04   0.0
+      I3 (Deserializer)                2.28e-06 4.55e-04 2.30e+05 6.87e-04   0.3
+      I2 (edge_bit_cnt)                1.47e-04 7.18e-04 3.55e+05 1.22e-03   0.5
+      I1 (data_sampling)               2.95e-05 2.56e-04 3.75e+05 6.61e-04   0.3
+      I0 (FSM_RX)                      1.07e-04 5.17e-04 4.42e+05 1.07e-03   0.5
+    I0 (UART_TX)                       1.92e-04 1.52e-04 7.82e+05 1.13e-03   0.5
+      I3 (MUX)                            0.000    0.000 2.34e+04 2.34e-05   0.0
+      I2 (Parity)                         0.000 4.49e-05 2.64e+05 3.09e-04   0.1
+      I1 (serializer)                     0.000 6.94e-05 3.39e+05 4.09e-04   0.2
+      I0 (FSM_TX)                         0.000 2.49e-05 1.51e+05 1.76e-04   0.1
+1
